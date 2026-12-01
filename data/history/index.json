@@ -208,6 +208,19 @@
         "WDC",
         "FSLR"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "generated_at": "2026-12-01T10:56:50.526128Z",
+      "path": "2026-11-30.json",
+      "sha256": "62d08f3dfb6aeab090a1046ee4b179096e3a7f80c7bfa280d1f3ed659d46265e",
+      "top_tickers": [
+        "SNDK",
+        "INTU",
+        "FIS",
+        "MU",
+        "RDDT"
+      ]
     }
   ]
 }

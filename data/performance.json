@@ -1,6 +1,6 @@
 {
   "performance_schema_version": 1,
-  "generated_at": "2026-11-19T03:30:57.442482Z",
+  "generated_at": "2026-12-01T10:59:47.743301Z",
   "price_source": "Yahoo Finance adjusted daily closes accessed through yfinance",
   "horizons": {
     "1m": 21,
@@ -22,8 +22,18 @@
           "selection_score": 76.3,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-19",
+              "stock_return_pct": 41.48,
+              "spy_return_pct": -7.4,
+              "excess_vs_spy_pp": 48.88,
+              "sector_benchmark": "XLC",
+              "sector_return_pct": -5.7,
+              "excess_vs_sector_pp": 47.18,
+              "universe_return_pct": -2.65,
+              "excess_vs_universe_pp": 44.13,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -50,8 +60,18 @@
           "selection_score": 74.3,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-19",
+              "stock_return_pct": -13.08,
+              "spy_return_pct": -7.4,
+              "excess_vs_spy_pp": -5.68,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": -14.77,
+              "excess_vs_sector_pp": 1.69,
+              "universe_return_pct": -2.65,
+              "excess_vs_universe_pp": -10.43,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -78,8 +98,18 @@
           "selection_score": 73.8,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-19",
+              "stock_return_pct": -10.12,
+              "spy_return_pct": -7.4,
+              "excess_vs_spy_pp": -2.72,
+              "sector_benchmark": "XLC",
+              "sector_return_pct": -5.7,
+              "excess_vs_sector_pp": -4.42,
+              "universe_return_pct": -2.65,
+              "excess_vs_universe_pp": -7.47,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -106,8 +136,18 @@
           "selection_score": 72.2,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-19",
+              "stock_return_pct": -21.59,
+              "spy_return_pct": -7.4,
+              "excess_vs_spy_pp": -14.19,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": -14.77,
+              "excess_vs_sector_pp": -6.82,
+              "universe_return_pct": -2.65,
+              "excess_vs_universe_pp": -18.94,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -134,8 +174,18 @@
           "selection_score": 69.3,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-19",
+              "stock_return_pct": -3.29,
+              "spy_return_pct": -7.4,
+              "excess_vs_spy_pp": 4.11,
+              "sector_benchmark": "XLV",
+              "sector_return_pct": -0.83,
+              "excess_vs_sector_pp": -2.46,
+              "universe_return_pct": -2.65,
+              "excess_vs_universe_pp": -0.64,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -169,8 +219,18 @@
           "selection_score": 76.3,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-20",
+              "stock_return_pct": 31.79,
+              "spy_return_pct": -9.71,
+              "excess_vs_spy_pp": 41.5,
+              "sector_benchmark": "XLC",
+              "sector_return_pct": -6.88,
+              "excess_vs_sector_pp": 38.67,
+              "universe_return_pct": null,
+              "excess_vs_universe_pp": null,
+              "universe_coverage_pct": null
             },
             "3m": {
               "status": "pending",
@@ -197,8 +257,18 @@
           "selection_score": 75.0,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-20",
+              "stock_return_pct": -19.66,
+              "spy_return_pct": -9.71,
+              "excess_vs_spy_pp": -9.95,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": -18.28,
+              "excess_vs_sector_pp": -1.38,
+              "universe_return_pct": null,
+              "excess_vs_universe_pp": null,
+              "universe_coverage_pct": null
             },
             "3m": {
               "status": "pending",
@@ -225,8 +295,18 @@
           "selection_score": 74.2,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-20",
+              "stock_return_pct": -26.28,
+              "spy_return_pct": -9.71,
+              "excess_vs_spy_pp": -16.57,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": -18.28,
+              "excess_vs_sector_pp": -8.0,
+              "universe_return_pct": null,
+              "excess_vs_universe_pp": null,
+              "universe_coverage_pct": null
             },
             "3m": {
               "status": "pending",
@@ -253,8 +333,18 @@
           "selection_score": 72.7,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-20",
+              "stock_return_pct": -15.39,
+              "spy_return_pct": -9.71,
+              "excess_vs_spy_pp": -5.68,
+              "sector_benchmark": "XLC",
+              "sector_return_pct": -6.88,
+              "excess_vs_sector_pp": -8.51,
+              "universe_return_pct": null,
+              "excess_vs_universe_pp": null,
+              "universe_coverage_pct": null
             },
             "3m": {
               "status": "pending",
@@ -281,8 +371,18 @@
           "selection_score": 69.3,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-20",
+              "stock_return_pct": -49.73,
+              "spy_return_pct": -9.71,
+              "excess_vs_spy_pp": -40.02,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": -18.28,
+              "excess_vs_sector_pp": -31.45,
+              "universe_return_pct": null,
+              "excess_vs_universe_pp": null,
+              "universe_coverage_pct": null
             },
             "3m": {
               "status": "pending",
@@ -316,8 +416,18 @@
           "selection_score": 76.8,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-23",
+              "stock_return_pct": -13.51,
+              "spy_return_pct": -4.96,
+              "excess_vs_spy_pp": -8.55,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": -11.38,
+              "excess_vs_sector_pp": -2.13,
+              "universe_return_pct": -2.15,
+              "excess_vs_universe_pp": -11.36,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -344,8 +454,18 @@
           "selection_score": 76.6,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-23",
+              "stock_return_pct": 43.68,
+              "spy_return_pct": -4.96,
+              "excess_vs_spy_pp": 48.64,
+              "sector_benchmark": "XLC",
+              "sector_return_pct": -1.81,
+              "excess_vs_sector_pp": 45.49,
+              "universe_return_pct": -2.15,
+              "excess_vs_universe_pp": 45.83,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -372,8 +492,18 @@
           "selection_score": 74.7,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-23",
+              "stock_return_pct": -14.8,
+              "spy_return_pct": -4.96,
+              "excess_vs_spy_pp": -9.84,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": -11.38,
+              "excess_vs_sector_pp": -3.42,
+              "universe_return_pct": -2.15,
+              "excess_vs_universe_pp": -12.65,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -400,8 +530,18 @@
           "selection_score": 73.4,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-23",
+              "stock_return_pct": -11.77,
+              "spy_return_pct": -4.96,
+              "excess_vs_spy_pp": -6.81,
+              "sector_benchmark": "XLC",
+              "sector_return_pct": -1.81,
+              "excess_vs_sector_pp": -9.96,
+              "universe_return_pct": -2.15,
+              "excess_vs_universe_pp": -9.62,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -428,8 +568,18 @@
           "selection_score": 72.1,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-23",
+              "stock_return_pct": -0.11,
+              "spy_return_pct": -4.96,
+              "excess_vs_spy_pp": 4.85,
+              "sector_benchmark": "XLI",
+              "sector_return_pct": -1.31,
+              "excess_vs_sector_pp": 1.2,
+              "universe_return_pct": -2.15,
+              "excess_vs_universe_pp": 2.04,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -463,8 +613,18 @@
           "selection_score": 76.5,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-24",
+              "stock_return_pct": 46.16,
+              "spy_return_pct": -6.09,
+              "excess_vs_spy_pp": 52.25,
+              "sector_benchmark": "XLC",
+              "sector_return_pct": 0.58,
+              "excess_vs_sector_pp": 45.58,
+              "universe_return_pct": -2.08,
+              "excess_vs_universe_pp": 48.24,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -491,8 +651,18 @@
           "selection_score": 75.4,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-24",
+              "stock_return_pct": -11.98,
+              "spy_return_pct": -6.09,
+              "excess_vs_spy_pp": -5.89,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": -15.69,
+              "excess_vs_sector_pp": 3.71,
+              "universe_return_pct": -2.08,
+              "excess_vs_universe_pp": -9.9,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -519,8 +689,18 @@
           "selection_score": 75.0,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-24",
+              "stock_return_pct": -23.08,
+              "spy_return_pct": -6.09,
+              "excess_vs_spy_pp": -16.99,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": -15.69,
+              "excess_vs_sector_pp": -7.39,
+              "universe_return_pct": -2.08,
+              "excess_vs_universe_pp": -21.0,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -547,8 +727,18 @@
           "selection_score": 74.6,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-24",
+              "stock_return_pct": -7.87,
+              "spy_return_pct": -6.09,
+              "excess_vs_spy_pp": -1.78,
+              "sector_benchmark": "XLC",
+              "sector_return_pct": 0.58,
+              "excess_vs_sector_pp": -8.45,
+              "universe_return_pct": -2.08,
+              "excess_vs_universe_pp": -5.79,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -575,8 +765,18 @@
           "selection_score": 69.1,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-24",
+              "stock_return_pct": -50.33,
+              "spy_return_pct": -6.09,
+              "excess_vs_spy_pp": -44.24,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": -15.69,
+              "excess_vs_sector_pp": -34.64,
+              "universe_return_pct": -2.08,
+              "excess_vs_universe_pp": -48.25,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -610,8 +810,18 @@
           "selection_score": 76.5,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-27",
+              "stock_return_pct": 53.56,
+              "spy_return_pct": -5.7,
+              "excess_vs_spy_pp": 59.26,
+              "sector_benchmark": "XLC",
+              "sector_return_pct": 4.21,
+              "excess_vs_sector_pp": 49.35,
+              "universe_return_pct": -0.08,
+              "excess_vs_universe_pp": 53.64,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -638,8 +848,18 @@
           "selection_score": 75.5,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-27",
+              "stock_return_pct": -1.71,
+              "spy_return_pct": -5.7,
+              "excess_vs_spy_pp": 3.99,
+              "sector_benchmark": "XLC",
+              "sector_return_pct": 4.21,
+              "excess_vs_sector_pp": -5.92,
+              "universe_return_pct": -0.08,
+              "excess_vs_universe_pp": -1.63,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -666,8 +886,18 @@
           "selection_score": 73.6,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-27",
+              "stock_return_pct": -15.05,
+              "spy_return_pct": -5.7,
+              "excess_vs_spy_pp": -9.35,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": -16.15,
+              "excess_vs_sector_pp": 1.1,
+              "universe_return_pct": -0.08,
+              "excess_vs_universe_pp": -14.97,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -694,8 +924,18 @@
           "selection_score": 70.9,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-27",
+              "stock_return_pct": -26.31,
+              "spy_return_pct": -5.7,
+              "excess_vs_spy_pp": -20.61,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": -16.15,
+              "excess_vs_sector_pp": -10.16,
+              "universe_return_pct": -0.08,
+              "excess_vs_universe_pp": -26.23,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -722,8 +962,18 @@
           "selection_score": 68.5,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-27",
+              "stock_return_pct": -6.73,
+              "spy_return_pct": -5.7,
+              "excess_vs_spy_pp": -1.03,
+              "sector_benchmark": "XLV",
+              "sector_return_pct": 2.49,
+              "excess_vs_sector_pp": -9.22,
+              "universe_return_pct": -0.08,
+              "excess_vs_universe_pp": -6.65,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -757,8 +1007,18 @@
           "selection_score": 77.0,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-30",
+              "stock_return_pct": 60.41,
+              "spy_return_pct": -4.74,
+              "excess_vs_spy_pp": 65.15,
+              "sector_benchmark": "XLC",
+              "sector_return_pct": 7.95,
+              "excess_vs_sector_pp": 52.46,
+              "universe_return_pct": -1.49,
+              "excess_vs_universe_pp": 61.9,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -785,8 +1045,18 @@
           "selection_score": 75.4,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-30",
+              "stock_return_pct": -0.76,
+              "spy_return_pct": -4.74,
+              "excess_vs_spy_pp": 3.98,
+              "sector_benchmark": "XLC",
+              "sector_return_pct": 7.95,
+              "excess_vs_sector_pp": -8.71,
+              "universe_return_pct": -1.49,
+              "excess_vs_universe_pp": 0.73,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -813,8 +1083,18 @@
           "selection_score": 73.4,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-30",
+              "stock_return_pct": -16.35,
+              "spy_return_pct": -4.74,
+              "excess_vs_spy_pp": -11.61,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": -14.25,
+              "excess_vs_sector_pp": -2.1,
+              "universe_return_pct": -1.49,
+              "excess_vs_universe_pp": -14.86,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -841,8 +1121,18 @@
           "selection_score": 70.8,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-30",
+              "stock_return_pct": -18.66,
+              "spy_return_pct": -4.74,
+              "excess_vs_spy_pp": -13.92,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": -14.25,
+              "excess_vs_sector_pp": -4.41,
+              "universe_return_pct": -1.49,
+              "excess_vs_universe_pp": -17.17,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -869,8 +1159,18 @@
           "selection_score": 69.8,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-11-30",
+              "stock_return_pct": -26.23,
+              "spy_return_pct": -4.74,
+              "excess_vs_spy_pp": -21.49,
+              "sector_benchmark": "XLC",
+              "sector_return_pct": 7.95,
+              "excess_vs_sector_pp": -34.18,
+              "universe_return_pct": -1.49,
+              "excess_vs_universe_pp": -24.74,
+              "universe_coverage_pct": 99.8
             },
             "3m": {
               "status": "pending",
@@ -2337,6 +2637,153 @@
           "sector": "Information Technology",
           "selection_price": 150.98,
           "selection_score": 73.2,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        }
+      ]
+    },
+    {
+      "selection_date": "2026-11-30",
+      "score_version": "quant-90-v1",
+      "snapshot_schema_version": 2,
+      "candidates": [
+        {
+          "ticker": "SNDK",
+          "sector": "Information Technology",
+          "selection_price": 89.83,
+          "selection_score": 90.0,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        },
+        {
+          "ticker": "INTU",
+          "sector": "Information Technology",
+          "selection_price": 270.54,
+          "selection_score": 83.2,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        },
+        {
+          "ticker": "FIS",
+          "sector": "Financials",
+          "selection_price": 27.6,
+          "selection_score": 81.9,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        },
+        {
+          "ticker": "MU",
+          "sector": "Information Technology",
+          "selection_price": 690.46,
+          "selection_score": 81.9,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        },
+        {
+          "ticker": "RDDT",
+          "sector": "Communication Services",
+          "selection_price": 95.6,
+          "selection_score": 80.3,
           "horizons": {
             "1m": {
               "status": "pending",
