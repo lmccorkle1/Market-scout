@@ -221,6 +221,19 @@
         "MU",
         "RDDT"
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "generated_at": "2026-12-02T17:28:59.192215Z",
+      "path": "2026-12-02.json",
+      "sha256": "36b09cfc15420587b6ffdcc796e728cf06b15d2b4f0b284a8151ad6c32a5a9b0",
+      "top_tickers": [
+        "SNDK",
+        "INTU",
+        "FIS",
+        "RDDT",
+        "NVDA"
+      ]
     }
   ]
 }
