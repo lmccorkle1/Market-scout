@@ -1,6 +1,6 @@
 {
   "performance_schema_version": 1,
-  "generated_at": "2026-12-02T17:32:26.977425Z",
+  "generated_at": "2026-12-03T21:36:46.556950Z",
   "price_source": "Yahoo Finance adjusted daily closes accessed through yfinance",
   "horizons": {
     "1m": 21,
@@ -31,9 +31,9 @@
               "sector_benchmark": "XLC",
               "sector_return_pct": -5.7,
               "excess_vs_sector_pp": 47.18,
-              "universe_return_pct": -2.65,
-              "excess_vs_universe_pp": 44.13,
-              "universe_coverage_pct": 99.8
+              "universe_return_pct": -2.66,
+              "excess_vs_universe_pp": 44.14,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
@@ -69,9 +69,9 @@
               "sector_benchmark": "XLK",
               "sector_return_pct": -14.77,
               "excess_vs_sector_pp": 1.69,
-              "universe_return_pct": -2.65,
-              "excess_vs_universe_pp": -10.43,
-              "universe_coverage_pct": 99.8
+              "universe_return_pct": -2.66,
+              "excess_vs_universe_pp": -10.42,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
@@ -107,9 +107,9 @@
               "sector_benchmark": "XLC",
               "sector_return_pct": -5.7,
               "excess_vs_sector_pp": -4.42,
-              "universe_return_pct": -2.65,
-              "excess_vs_universe_pp": -7.47,
-              "universe_coverage_pct": 99.8
+              "universe_return_pct": -2.66,
+              "excess_vs_universe_pp": -7.46,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
@@ -145,9 +145,9 @@
               "sector_benchmark": "XLK",
               "sector_return_pct": -14.77,
               "excess_vs_sector_pp": -6.82,
-              "universe_return_pct": -2.65,
-              "excess_vs_universe_pp": -18.94,
-              "universe_coverage_pct": 99.8
+              "universe_return_pct": -2.66,
+              "excess_vs_universe_pp": -18.93,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
@@ -183,9 +183,9 @@
               "sector_benchmark": "XLV",
               "sector_return_pct": -0.83,
               "excess_vs_sector_pp": -2.46,
-              "universe_return_pct": -2.65,
-              "excess_vs_universe_pp": -0.64,
-              "universe_coverage_pct": 99.8
+              "universe_return_pct": -2.66,
+              "excess_vs_universe_pp": -0.63,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
@@ -417,9 +417,9 @@
               "sector_benchmark": "XLK",
               "sector_return_pct": -11.38,
               "excess_vs_sector_pp": -2.13,
-              "universe_return_pct": -2.07,
-              "excess_vs_universe_pp": -11.44,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -2.08,
+              "excess_vs_universe_pp": -11.43,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -455,9 +455,9 @@
               "sector_benchmark": "XLC",
               "sector_return_pct": -1.81,
               "excess_vs_sector_pp": 45.49,
-              "universe_return_pct": -2.07,
-              "excess_vs_universe_pp": 45.75,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -2.08,
+              "excess_vs_universe_pp": 45.76,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -493,9 +493,9 @@
               "sector_benchmark": "XLK",
               "sector_return_pct": -11.38,
               "excess_vs_sector_pp": -3.42,
-              "universe_return_pct": -2.07,
-              "excess_vs_universe_pp": -12.73,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -2.08,
+              "excess_vs_universe_pp": -12.72,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -531,9 +531,9 @@
               "sector_benchmark": "XLC",
               "sector_return_pct": -1.81,
               "excess_vs_sector_pp": -9.96,
-              "universe_return_pct": -2.07,
-              "excess_vs_universe_pp": -9.7,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -2.08,
+              "excess_vs_universe_pp": -9.69,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -569,9 +569,9 @@
               "sector_benchmark": "XLI",
               "sector_return_pct": -1.31,
               "excess_vs_sector_pp": 1.2,
-              "universe_return_pct": -2.07,
-              "excess_vs_universe_pp": 1.96,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -2.08,
+              "excess_vs_universe_pp": 1.97,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -614,9 +614,9 @@
               "sector_benchmark": "XLC",
               "sector_return_pct": 0.58,
               "excess_vs_sector_pp": 45.58,
-              "universe_return_pct": -1.99,
-              "excess_vs_universe_pp": 48.15,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -2.0,
+              "excess_vs_universe_pp": 48.16,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -652,9 +652,9 @@
               "sector_benchmark": "XLK",
               "sector_return_pct": -15.69,
               "excess_vs_sector_pp": 3.71,
-              "universe_return_pct": -1.99,
-              "excess_vs_universe_pp": -9.99,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -2.0,
+              "excess_vs_universe_pp": -9.98,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -690,9 +690,9 @@
               "sector_benchmark": "XLK",
               "sector_return_pct": -15.69,
               "excess_vs_sector_pp": -7.39,
-              "universe_return_pct": -1.99,
-              "excess_vs_universe_pp": -21.09,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -2.0,
+              "excess_vs_universe_pp": -21.08,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -728,9 +728,9 @@
               "sector_benchmark": "XLC",
               "sector_return_pct": 0.58,
               "excess_vs_sector_pp": -8.45,
-              "universe_return_pct": -1.99,
-              "excess_vs_universe_pp": -5.88,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -2.0,
+              "excess_vs_universe_pp": -5.87,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -805,7 +805,7 @@
               "excess_vs_sector_pp": 49.35,
               "universe_return_pct": 0.02,
               "excess_vs_universe_pp": 53.54,
-              "universe_coverage_pct": 99.6
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -843,7 +843,7 @@
               "excess_vs_sector_pp": -5.92,
               "universe_return_pct": 0.02,
               "excess_vs_universe_pp": -1.73,
-              "universe_coverage_pct": 99.6
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -881,7 +881,7 @@
               "excess_vs_sector_pp": 1.1,
               "universe_return_pct": 0.02,
               "excess_vs_universe_pp": -15.07,
-              "universe_coverage_pct": 99.6
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -919,7 +919,7 @@
               "excess_vs_sector_pp": -10.16,
               "universe_return_pct": 0.02,
               "excess_vs_universe_pp": -26.33,
-              "universe_coverage_pct": 99.6
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -957,7 +957,7 @@
               "excess_vs_sector_pp": -9.22,
               "universe_return_pct": 0.02,
               "excess_vs_universe_pp": -6.75,
-              "universe_coverage_pct": 99.6
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -1000,9 +1000,9 @@
               "sector_benchmark": "XLC",
               "sector_return_pct": 7.95,
               "excess_vs_sector_pp": 52.46,
-              "universe_return_pct": -1.4,
-              "excess_vs_universe_pp": 61.81,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -1.41,
+              "excess_vs_universe_pp": 61.82,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -1038,9 +1038,9 @@
               "sector_benchmark": "XLC",
               "sector_return_pct": 7.95,
               "excess_vs_sector_pp": -8.71,
-              "universe_return_pct": -1.4,
-              "excess_vs_universe_pp": 0.64,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -1.41,
+              "excess_vs_universe_pp": 0.65,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -1076,9 +1076,9 @@
               "sector_benchmark": "XLK",
               "sector_return_pct": -14.25,
               "excess_vs_sector_pp": -2.1,
-              "universe_return_pct": -1.4,
-              "excess_vs_universe_pp": -14.95,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -1.41,
+              "excess_vs_universe_pp": -14.94,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -1114,9 +1114,9 @@
               "sector_benchmark": "XLK",
               "sector_return_pct": -14.25,
               "excess_vs_sector_pp": -4.41,
-              "universe_return_pct": -1.4,
-              "excess_vs_universe_pp": -17.26,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -1.41,
+              "excess_vs_universe_pp": -17.25,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -1152,9 +1152,9 @@
               "sector_benchmark": "XLC",
               "sector_return_pct": 7.95,
               "excess_vs_sector_pp": -34.18,
-              "universe_return_pct": -1.4,
-              "excess_vs_universe_pp": -24.83,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -1.41,
+              "excess_vs_universe_pp": -24.82,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -1197,9 +1197,9 @@
               "sector_benchmark": "XLC",
               "sector_return_pct": 11.0,
               "excess_vs_sector_pp": 76.23,
-              "universe_return_pct": -0.0,
-              "excess_vs_universe_pp": 87.23,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -0.01,
+              "excess_vs_universe_pp": 87.24,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -1235,9 +1235,9 @@
               "sector_benchmark": "XLC",
               "sector_return_pct": 11.0,
               "excess_vs_sector_pp": -3.29,
-              "universe_return_pct": -0.0,
-              "excess_vs_universe_pp": 7.71,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -0.01,
+              "excess_vs_universe_pp": 7.72,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -1273,9 +1273,9 @@
               "sector_benchmark": "XLC",
               "sector_return_pct": 11.0,
               "excess_vs_sector_pp": -12.71,
-              "universe_return_pct": -0.0,
-              "excess_vs_universe_pp": -1.71,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -0.01,
+              "excess_vs_universe_pp": -1.7,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -1311,9 +1311,9 @@
               "sector_benchmark": "XLK",
               "sector_return_pct": -7.78,
               "excess_vs_sector_pp": -0.11,
-              "universe_return_pct": -0.0,
-              "excess_vs_universe_pp": -7.89,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -0.01,
+              "excess_vs_universe_pp": -7.88,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -1349,9 +1349,9 @@
               "sector_benchmark": "XLK",
               "sector_return_pct": -7.78,
               "excess_vs_sector_pp": -2.97,
-              "universe_return_pct": -0.0,
-              "excess_vs_universe_pp": -10.75,
-              "universe_coverage_pct": 99.6
+              "universe_return_pct": -0.01,
+              "excess_vs_universe_pp": -10.74,
+              "universe_coverage_pct": 99.4
             },
             "3m": {
               "status": "pending",
@@ -1385,18 +1385,10 @@
           "selection_score": 89.2,
           "horizons": {
             "1m": {
-              "status": "measured",
+              "status": "unavailable",
               "trading_sessions_required": 21,
               "target_date": "2026-12-02",
-              "stock_return_pct": -33.33,
-              "spy_return_pct": -1.64,
-              "excess_vs_spy_pp": -31.69,
-              "sector_benchmark": "XLK",
-              "sector_return_pct": -5.6,
-              "excess_vs_sector_pp": -27.73,
-              "universe_return_pct": -0.23,
-              "excess_vs_universe_pp": -33.1,
-              "universe_coverage_pct": 99.4
+              "reason": "Candidate or SPY adjusted close was unavailable"
             },
             "3m": {
               "status": "pending",
@@ -1426,14 +1418,14 @@
               "status": "measured",
               "trading_sessions_required": 21,
               "target_date": "2026-12-02",
-              "stock_return_pct": 6.63,
-              "spy_return_pct": -1.64,
-              "excess_vs_spy_pp": 8.27,
+              "stock_return_pct": 6.83,
+              "spy_return_pct": -1.76,
+              "excess_vs_spy_pp": 8.59,
               "sector_benchmark": "XLC",
-              "sector_return_pct": 10.23,
-              "excess_vs_sector_pp": -3.6,
-              "universe_return_pct": -0.23,
-              "excess_vs_universe_pp": 6.86,
+              "sector_return_pct": 10.28,
+              "excess_vs_sector_pp": -3.45,
+              "universe_return_pct": -0.33,
+              "excess_vs_universe_pp": 7.16,
               "universe_coverage_pct": 99.4
             },
             "3m": {
@@ -1464,14 +1456,14 @@
               "status": "measured",
               "trading_sessions_required": 21,
               "target_date": "2026-12-02",
-              "stock_return_pct": 85.47,
-              "spy_return_pct": -1.64,
-              "excess_vs_spy_pp": 87.11,
+              "stock_return_pct": 84.56,
+              "spy_return_pct": -1.76,
+              "excess_vs_spy_pp": 86.32,
               "sector_benchmark": "XLC",
-              "sector_return_pct": 10.23,
-              "excess_vs_sector_pp": 75.24,
-              "universe_return_pct": -0.23,
-              "excess_vs_universe_pp": 85.7,
+              "sector_return_pct": 10.28,
+              "excess_vs_sector_pp": 74.28,
+              "universe_return_pct": -0.33,
+              "excess_vs_universe_pp": 84.89,
               "universe_coverage_pct": 99.4
             },
             "3m": {
@@ -1502,14 +1494,14 @@
               "status": "measured",
               "trading_sessions_required": 21,
               "target_date": "2026-12-02",
-              "stock_return_pct": -1.08,
-              "spy_return_pct": -1.64,
-              "excess_vs_spy_pp": 0.56,
+              "stock_return_pct": -4.55,
+              "spy_return_pct": -1.76,
+              "excess_vs_spy_pp": -2.79,
               "sector_benchmark": "XLK",
-              "sector_return_pct": -5.6,
-              "excess_vs_sector_pp": 4.52,
-              "universe_return_pct": -0.23,
-              "excess_vs_universe_pp": -0.85,
+              "sector_return_pct": -5.83,
+              "excess_vs_sector_pp": 1.28,
+              "universe_return_pct": -0.33,
+              "excess_vs_universe_pp": -4.22,
               "universe_coverage_pct": 99.4
             },
             "3m": {
@@ -1540,14 +1532,14 @@
               "status": "measured",
               "trading_sessions_required": 21,
               "target_date": "2026-12-02",
-              "stock_return_pct": -3.54,
-              "spy_return_pct": -1.64,
-              "excess_vs_spy_pp": -1.9,
+              "stock_return_pct": -3.43,
+              "spy_return_pct": -1.76,
+              "excess_vs_spy_pp": -1.67,
               "sector_benchmark": "XLC",
-              "sector_return_pct": 10.23,
-              "excess_vs_sector_pp": -13.77,
-              "universe_return_pct": -0.23,
-              "excess_vs_universe_pp": -3.31,
+              "sector_return_pct": 10.28,
+              "excess_vs_sector_pp": -13.71,
+              "universe_return_pct": -0.33,
+              "excess_vs_universe_pp": -3.1,
               "universe_coverage_pct": 99.4
             },
             "3m": {
@@ -3015,6 +3007,153 @@
           "sector": "Information Technology",
           "selection_price": 151.76,
           "selection_score": 75.5,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        }
+      ]
+    },
+    {
+      "selection_date": "2026-12-03",
+      "score_version": "quant-90-v1",
+      "snapshot_schema_version": 2,
+      "candidates": [
+        {
+          "ticker": "SNDK",
+          "sector": "Information Technology",
+          "selection_price": 101.12,
+          "selection_score": 90.0,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        },
+        {
+          "ticker": "INTU",
+          "sector": "Information Technology",
+          "selection_price": 272.51,
+          "selection_score": 83.1,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        },
+        {
+          "ticker": "FIS",
+          "sector": "Financials",
+          "selection_price": 26.13,
+          "selection_score": 81.9,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        },
+        {
+          "ticker": "RDDT",
+          "sector": "Communication Services",
+          "selection_price": 97.57,
+          "selection_score": 79.9,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        },
+        {
+          "ticker": "WDC",
+          "sector": "Information Technology",
+          "selection_price": 329.78,
+          "selection_score": 75.8,
           "horizons": {
             "1m": {
               "status": "pending",
