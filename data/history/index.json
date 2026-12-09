@@ -273,6 +273,19 @@
         "MU",
         "NVDA"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "generated_at": "2026-12-09T06:47:18.642367Z",
+      "path": "2026-12-08.json",
+      "sha256": "02df9d3cc11d9cf4965d56ef536040c4ddf855b8c5493b0781f00fd242c36a6d",
+      "top_tickers": [
+        "SNDK",
+        "MU",
+        "FIS",
+        "INTU",
+        "NVDA"
+      ]
     }
   ]
 }
