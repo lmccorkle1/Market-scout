@@ -286,6 +286,19 @@
         "INTU",
         "NVDA"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "generated_at": "2026-12-10T10:26:48.389042Z",
+      "path": "2026-12-09.json",
+      "sha256": "f52d9758f4da988a095877966a87e5c46f63b6d87853e52975537d4c932edebe",
+      "top_tickers": [
+        "SNDK",
+        "FIS",
+        "INTU",
+        "NVDA",
+        "RDDT"
+      ]
     }
   ]
 }
