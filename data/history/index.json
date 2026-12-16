@@ -327,6 +327,19 @@
       ]
     },
     {
+      "date": "2026-12-14",
+      "generated_at": "2026-12-16T09:51:41.472069Z",
+      "path": "2026-12-14.json",
+      "sha256": "83098d010e3e61dc2905bdc1fd8df376eeea43bce31d0a1f1881ffc2246ecb02",
+      "top_tickers": [
+        "SNDK",
+        "INTU",
+        "FIS",
+        "NVDA",
+        "RDDT"
+      ]
+    },
+    {
       "date": "2026-12-15",
       "generated_at": "2026-12-15T16:02:48.195200Z",
       "path": "2026-12-15.json",
