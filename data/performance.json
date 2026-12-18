@@ -1,6 +1,6 @@
 {
   "performance_schema_version": 1,
-  "generated_at": "2026-12-17T02:31:33.085289Z",
+  "generated_at": "2026-12-18T01:36:05.766066Z",
   "price_source": "Yahoo Finance adjusted daily closes accessed through yfinance",
   "horizons": {
     "1m": 21,
@@ -2592,9 +2592,9 @@
               "sector_benchmark": "XLK",
               "sector_return_pct": -4.99,
               "excess_vs_sector_pp": -4.04,
-              "universe_return_pct": -4.45,
-              "excess_vs_universe_pp": -4.58,
-              "universe_coverage_pct": 99.4
+              "universe_return_pct": -4.44,
+              "excess_vs_universe_pp": -4.59,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
@@ -2630,9 +2630,9 @@
               "sector_benchmark": "XLF",
               "sector_return_pct": -8.61,
               "excess_vs_sector_pp": -8.6,
-              "universe_return_pct": -4.45,
-              "excess_vs_universe_pp": -12.76,
-              "universe_coverage_pct": 99.4
+              "universe_return_pct": -4.44,
+              "excess_vs_universe_pp": -12.77,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
@@ -2668,9 +2668,9 @@
               "sector_benchmark": "XLK",
               "sector_return_pct": -4.99,
               "excess_vs_sector_pp": 16.5,
-              "universe_return_pct": -4.45,
-              "excess_vs_universe_pp": 15.96,
-              "universe_coverage_pct": 99.4
+              "universe_return_pct": -4.44,
+              "excess_vs_universe_pp": 15.95,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
@@ -2706,9 +2706,9 @@
               "sector_benchmark": "XLC",
               "sector_return_pct": 1.85,
               "excess_vs_sector_pp": 3.5,
-              "universe_return_pct": -4.45,
-              "excess_vs_universe_pp": 9.8,
-              "universe_coverage_pct": 99.4
+              "universe_return_pct": -4.44,
+              "excess_vs_universe_pp": 9.79,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
@@ -2744,9 +2744,9 @@
               "sector_benchmark": "XLK",
               "sector_return_pct": -4.99,
               "excess_vs_sector_pp": 28.86,
-              "universe_return_pct": -4.45,
-              "excess_vs_universe_pp": 28.32,
-              "universe_coverage_pct": 99.4
+              "universe_return_pct": -4.44,
+              "excess_vs_universe_pp": 28.31,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
