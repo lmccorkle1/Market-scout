@@ -1,6 +1,6 @@
 {
   "performance_schema_version": 1,
-  "generated_at": "2026-12-19T01:25:29.273033Z",
+  "generated_at": "2026-12-22T03:25:41.808289Z",
   "price_source": "Yahoo Finance adjusted daily closes accessed through yfinance",
   "horizons": {
     "1m": 21,
@@ -2977,8 +2977,18 @@
           "selection_score": 81.9,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-12-18",
+              "stock_return_pct": -7.73,
+              "spy_return_pct": -0.06,
+              "excess_vs_spy_pp": -7.67,
+              "sector_benchmark": "XLF",
+              "sector_return_pct": -2.68,
+              "excess_vs_sector_pp": -5.05,
+              "universe_return_pct": 0.06,
+              "excess_vs_universe_pp": -7.79,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
@@ -3005,8 +3015,18 @@
           "selection_score": 81.9,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-12-18",
+              "stock_return_pct": 14.33,
+              "spy_return_pct": -0.06,
+              "excess_vs_spy_pp": 14.39,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": 2.72,
+              "excess_vs_sector_pp": 11.61,
+              "universe_return_pct": 0.06,
+              "excess_vs_universe_pp": 14.27,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
@@ -3033,8 +3053,18 @@
           "selection_score": 80.5,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-12-18",
+              "stock_return_pct": 14.61,
+              "spy_return_pct": -0.06,
+              "excess_vs_spy_pp": 14.67,
+              "sector_benchmark": "XLC",
+              "sector_return_pct": 7.97,
+              "excess_vs_sector_pp": 6.64,
+              "universe_return_pct": 0.06,
+              "excess_vs_universe_pp": 14.55,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
@@ -3061,8 +3091,18 @@
           "selection_score": 78.8,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-12-18",
+              "stock_return_pct": 26.75,
+              "spy_return_pct": -0.06,
+              "excess_vs_spy_pp": 26.81,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": 2.72,
+              "excess_vs_sector_pp": 24.03,
+              "universe_return_pct": 0.06,
+              "excess_vs_universe_pp": 26.69,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
@@ -3089,8 +3129,18 @@
           "selection_score": 73.2,
           "horizons": {
             "1m": {
-              "status": "pending",
-              "trading_sessions_required": 21
+              "status": "measured",
+              "trading_sessions_required": 21,
+              "target_date": "2026-12-18",
+              "stock_return_pct": -0.97,
+              "spy_return_pct": -0.06,
+              "excess_vs_spy_pp": -0.91,
+              "sector_benchmark": "XLK",
+              "sector_return_pct": 2.72,
+              "excess_vs_sector_pp": -3.69,
+              "universe_return_pct": 0.06,
+              "excess_vs_universe_pp": -1.03,
+              "universe_coverage_pct": 99.6
             },
             "3m": {
               "status": "pending",
@@ -4998,6 +5048,153 @@
           "sector": "Information Technology",
           "selection_price": 137.77,
           "selection_score": 77.0,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        }
+      ]
+    },
+    {
+      "selection_date": "2026-12-21",
+      "score_version": "quant-90-v1",
+      "snapshot_schema_version": 2,
+      "candidates": [
+        {
+          "ticker": "SNDK",
+          "sector": "Information Technology",
+          "selection_price": 91.85,
+          "selection_score": 90.0,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        },
+        {
+          "ticker": "INTU",
+          "sector": "Information Technology",
+          "selection_price": 276.47,
+          "selection_score": 82.7,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        },
+        {
+          "ticker": "FIS",
+          "sector": "Financials",
+          "selection_price": 24.55,
+          "selection_score": 82.0,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        },
+        {
+          "ticker": "NVDA",
+          "sector": "Information Technology",
+          "selection_price": 141.44,
+          "selection_score": 75.9,
+          "horizons": {
+            "1m": {
+              "status": "pending",
+              "trading_sessions_required": 21
+            },
+            "3m": {
+              "status": "pending",
+              "trading_sessions_required": 63
+            },
+            "6m": {
+              "status": "pending",
+              "trading_sessions_required": 126
+            },
+            "12m": {
+              "status": "pending",
+              "trading_sessions_required": 252
+            },
+            "24m": {
+              "status": "pending",
+              "trading_sessions_required": 504
+            }
+          }
+        },
+        {
+          "ticker": "RDDT",
+          "sector": "Communication Services",
+          "selection_price": 113.44,
+          "selection_score": 73.8,
           "horizons": {
             "1m": {
               "status": "pending",
