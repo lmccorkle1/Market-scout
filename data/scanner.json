@@ -1,7 +1,7 @@
 {
   "schema_version": 9,
   "status": "ok",
-  "generated_at": "2026-12-22T03:21:15.791195Z",
+  "generated_at": "2026-12-23T02:23:37.240658Z",
   "universe_source": "Wikipedia S&P 500 list + disclosed selected growth/ETF symbols",
   "universe_count": 515,
   "screened_count": 515,
@@ -27,7 +27,7 @@
       "price": 91.85,
       "drawdown_pct": -68.5,
       "ma50": 119.07,
-      "average_dollar_volume_20d": 10412233223.24,
+      "average_dollar_volume_20d": 10414355876.71,
       "price_score": 100.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -47,13 +47,13 @@
           "earnings_growth_pct": 6909.6,
           "profit_margin_pct": 67.04,
           "return_on_equity_pct": 141.17,
-          "trailing_pe": 5.87,
-          "ev_to_ebitda": 4.69,
-          "fcf_yield_pct": 10.75,
+          "trailing_pe": 5.78,
+          "ev_to_ebitda": 4.4,
+          "fcf_yield_pct": 11.44,
           "debt_to_equity": 1.11,
           "current_ratio": 2.58,
           "free_cash_flow": 11241124864.0,
-          "market_cap": 104554217472.0
+          "market_cap": 98282102784.0
         },
         "component_scores": {
           "fundamentals_30": 30,
@@ -95,20 +95,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 5.87,
-              "sector_median": 18.74,
+              "value": 5.78,
+              "sector_median": 18.7,
               "cheapness_percentile": 91.7,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 4.69,
-              "sector_median": 17.11,
+              "value": 4.4,
+              "sector_median": 16.46,
               "cheapness_percentile": 97.4,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 10.75,
-              "sector_median": 1.95,
+              "value": 11.44,
+              "sector_median": 2.04,
               "cheapness_percentile": 91.7,
               "peer_count": 18
             }
@@ -128,7 +128,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -178,7 +178,7 @@
       "price": 276.47,
       "drawdown_pct": -58.6,
       "ma50": 309.27,
-      "average_dollar_volume_20d": 1135270766.64,
+      "average_dollar_volume_20d": 1136683528.34,
       "price_score": 98.4,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -198,13 +198,13 @@
           "earnings_growth_pct": 62.9,
           "profit_margin_pct": 21.97,
           "return_on_equity_pct": 25.64,
-          "trailing_pe": 15.74,
-          "ev_to_ebitda": 10.47,
-          "fcf_yield_pct": 9.5,
+          "trailing_pe": 15.82,
+          "ev_to_ebitda": 10.53,
+          "fcf_yield_pct": 9.45,
           "debt_to_equity": 42.29,
           "current_ratio": 1.45,
           "free_cash_flow": 6919499776.0,
-          "market_cap": 72841371648.0
+          "market_cap": 73249751040.0
         },
         "component_scores": {
           "fundamentals_30": 26.8,
@@ -213,7 +213,7 @@
           "financial_strength_15": 13.2,
           "catalysts_10": null
         },
-        "quant_score_90": 82.7,
+        "quant_score_90": 82.6,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -246,20 +246,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 15.74,
-              "sector_median": 18.74,
+              "value": 15.82,
+              "sector_median": 18.7,
               "cheapness_percentile": 58.3,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 10.47,
-              "sector_median": 17.11,
+              "value": 10.53,
+              "sector_median": 16.46,
               "cheapness_percentile": 76.3,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 9.5,
-              "sector_median": 1.95,
+              "value": 9.45,
+              "sector_median": 2.04,
               "cheapness_percentile": 86.1,
               "peer_count": 18
             }
@@ -279,7 +279,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 52 days ago"
+              "reason": "Latest quarterly period ended 53 days ago"
             },
             {
               "id": "dilution",
@@ -413,7 +413,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -463,7 +463,7 @@
       "price": 141.44,
       "drawdown_pct": -40.8,
       "ma50": 172.17,
-      "average_dollar_volume_20d": 44541907678.65,
+      "average_dollar_volume_20d": 44571586741.56,
       "price_score": 79.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -483,22 +483,22 @@
           "earnings_growth_pct": 107.7,
           "profit_margin_pct": 62.53,
           "return_on_equity_pct": 117.36,
-          "trailing_pe": 14.83,
-          "ev_to_ebitda": 13.8,
-          "fcf_yield_pct": 2.28,
+          "trailing_pe": 14.49,
+          "ev_to_ebitda": 13.15,
+          "fcf_yield_pct": 2.39,
           "debt_to_equity": 14.52,
           "current_ratio": 4.08,
           "free_cash_flow": 77337624576.0,
-          "market_cap": 3394560065536.0
+          "market_cap": 3238319882240.0
         },
         "component_scores": {
           "fundamentals_30": 30,
-          "valuation_25": 15.1,
+          "valuation_25": 15.6,
           "selloff_20": 15.8,
           "financial_strength_15": 15.0,
           "catalysts_10": null
         },
-        "quant_score_90": 75.9,
+        "quant_score_90": 76.4,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -529,24 +529,24 @@
         "sector_valuation": {
           "status": "near_median",
           "reason": "Current valuation compared with the enriched selloff candidates in the same sector",
-          "cheapness_percentile": 60.9,
+          "cheapness_percentile": 62.7,
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 14.83,
-              "sector_median": 18.74,
+              "value": 14.49,
+              "sector_median": 18.7,
               "cheapness_percentile": 63.9,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 13.8,
-              "sector_median": 17.11,
-              "cheapness_percentile": 60.5,
+              "value": 13.15,
+              "sector_median": 16.46,
+              "cheapness_percentile": 65.8,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 2.28,
-              "sector_median": 1.95,
+              "value": 2.39,
+              "sector_median": 2.04,
               "cheapness_percentile": 58.3,
               "peer_count": 18
             }
@@ -566,7 +566,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 144 days ago"
+              "reason": "Latest quarterly period ended 145 days ago"
             },
             {
               "id": "dilution",
@@ -636,22 +636,22 @@
           "earnings_growth_pct": 74.9,
           "profit_margin_pct": 32.1,
           "return_on_equity_pct": 32.03,
-          "trailing_pe": 23.15,
-          "ev_to_ebitda": 20.44,
-          "fcf_yield_pct": 3.71,
+          "trailing_pe": 23.31,
+          "ev_to_ebitda": 20.6,
+          "fcf_yield_pct": 3.68,
           "debt_to_equity": 0.88,
           "current_ratio": 10.8,
           "free_cash_flow": 811615232.0,
-          "market_cap": 21904553984.0
+          "market_cap": 22057097216.0
         },
         "component_scores": {
           "fundamentals_30": 30,
-          "valuation_25": 12.0,
+          "valuation_25": 11.8,
           "selloff_20": 16.9,
           "financial_strength_15": 15.0,
           "catalysts_10": null
         },
-        "quant_score_90": 73.8,
+        "quant_score_90": 73.7,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -700,7 +700,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -752,7 +752,7 @@
       "price": 96.83,
       "drawdown_pct": -62.2,
       "ma50": 128.89,
-      "average_dollar_volume_20d": 1051645939.6,
+      "average_dollar_volume_20d": 1051772302.75,
       "price_score": 100.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -773,12 +773,12 @@
           "profit_margin_pct": -12.89,
           "return_on_equity_pct": -4.68,
           "trailing_pe": null,
-          "ev_to_ebitda": 87.3,
-          "fcf_yield_pct": 14.36,
+          "ev_to_ebitda": 87.54,
+          "fcf_yield_pct": 14.33,
           "debt_to_equity": 49.4,
           "current_ratio": 2.42,
           "free_cash_flow": 3681990144.0,
-          "market_cap": 25637042176.0
+          "market_cap": 25703233536.0
         },
         "component_scores": {
           "fundamentals_30": 10,
@@ -834,7 +834,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -879,7 +879,7 @@
       "price": 614.04,
       "drawdown_pct": -65.3,
       "ma50": 701.39,
-      "average_dollar_volume_20d": 419872090.02,
+      "average_dollar_volume_20d": 420519902.19,
       "price_score": 100.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -899,22 +899,22 @@
           "earnings_growth_pct": 26.5,
           "profit_margin_pct": 32.94,
           "return_on_equity_pct": null,
-          "trailing_pe": 16.91,
-          "ev_to_ebitda": 13.9,
-          "fcf_yield_pct": 6.43,
+          "trailing_pe": 17.26,
+          "ev_to_ebitda": 14.11,
+          "fcf_yield_pct": 6.3,
           "debt_to_equity": null,
           "current_ratio": 0.99,
           "free_cash_flow": 843796608.0,
-          "market_cap": 13128744960.0
+          "market_cap": 13401351168.0
         },
         "component_scores": {
           "fundamentals_30": 25,
-          "valuation_25": 19.6,
+          "valuation_25": 19.2,
           "selloff_20": 20.0,
           "financial_strength_15": 5.9,
           "catalysts_10": null
         },
-        "quant_score_90": 70.5,
+        "quant_score_90": 70.1,
         "data_fields_available": 8,
         "data_fields_required": 7,
         "eligible": true,
@@ -949,20 +949,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 16.91,
-              "sector_median": 18.74,
+              "value": 17.26,
+              "sector_median": 18.7,
               "cheapness_percentile": 52.8,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 13.9,
-              "sector_median": 17.11,
+              "value": 14.11,
+              "sector_median": 16.46,
               "cheapness_percentile": 55.3,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 6.43,
-              "sector_median": 1.95,
+              "value": 6.3,
+              "sector_median": 2.04,
               "cheapness_percentile": 75.0,
               "peer_count": 18
             }
@@ -982,7 +982,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -1111,7 +1111,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -1161,7 +1161,7 @@
       "price": 13.5,
       "drawdown_pct": -64.7,
       "ma50": 20.52,
-      "average_dollar_volume_20d": 148353019.79,
+      "average_dollar_volume_20d": 148368747.29,
       "price_score": 100.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -1182,12 +1182,12 @@
           "profit_margin_pct": -6.65,
           "return_on_equity_pct": -40.77,
           "trailing_pe": null,
-          "ev_to_ebitda": -53.13,
-          "fcf_yield_pct": 18.11,
+          "ev_to_ebitda": -51.98,
+          "fcf_yield_pct": 18.62,
           "debt_to_equity": 439.28,
           "current_ratio": 0.92,
           "free_cash_flow": 573203392.0,
-          "market_cap": 3164567552.0
+          "market_cap": 3077835008.0
         },
         "component_scores": {
           "fundamentals_30": 10,
@@ -1246,7 +1246,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -1291,7 +1291,7 @@
       "price": 25.27,
       "drawdown_pct": -54.4,
       "ma50": 37.52,
-      "average_dollar_volume_20d": 2445043043.22,
+      "average_dollar_volume_20d": 2445260996.98,
       "price_score": 100.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -1418,7 +1418,7 @@
       "price": 99.37,
       "drawdown_pct": -65.3,
       "ma50": 127.74,
-      "average_dollar_volume_20d": 2483422573.07,
+      "average_dollar_volume_20d": 2483991466.34,
       "price_score": 100.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -1439,12 +1439,12 @@
           "profit_margin_pct": 5.68,
           "return_on_equity_pct": 1.46,
           "trailing_pe": null,
-          "ev_to_ebitda": 61.71,
-          "fcf_yield_pct": -70.06,
+          "ev_to_ebitda": 58.67,
+          "fcf_yield_pct": -74.83,
           "debt_to_equity": 130.88,
           "current_ratio": 5.31,
           "free_cash_flow": -20390912000.0,
-          "market_cap": 29105713152.0
+          "market_cap": 27248709632.0
         },
         "component_scores": {
           "fundamentals_30": 11.7,
@@ -1505,7 +1505,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -1550,7 +1550,7 @@
       "price": 78.59,
       "drawdown_pct": -50.6,
       "ma50": 106.73,
-      "average_dollar_volume_20d": 1630857292.17,
+      "average_dollar_volume_20d": 1631103671.81,
       "price_score": 100.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -1570,13 +1570,13 @@
           "earnings_growth_pct": -44.2,
           "profit_margin_pct": 9.36,
           "return_on_equity_pct": 11.85,
-          "trailing_pe": 56.54,
-          "ev_to_ebitda": 26.39,
-          "fcf_yield_pct": 7.05,
+          "trailing_pe": 56.76,
+          "ev_to_ebitda": 26.49,
+          "fcf_yield_pct": 7.03,
           "debt_to_equity": 64.26,
           "current_ratio": 0.72,
           "free_cash_flow": 5754250240.0,
-          "market_cap": 81569890304.0
+          "market_cap": 81891655680.0
         },
         "component_scores": {
           "fundamentals_30": 14.7,
@@ -1585,7 +1585,7 @@
           "financial_strength_15": 10.2,
           "catalysts_10": null
         },
-        "quant_score_90": 53.7,
+        "quant_score_90": 53.6,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -1620,20 +1620,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 56.54,
-              "sector_median": 18.74,
+              "value": 56.76,
+              "sector_median": 18.7,
               "cheapness_percentile": 2.8,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 26.39,
-              "sector_median": 17.11,
+              "value": 26.49,
+              "sector_median": 16.46,
               "cheapness_percentile": 18.4,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 7.05,
-              "sector_median": 1.95,
+              "value": 7.03,
+              "sector_median": 2.04,
               "cheapness_percentile": 80.6,
               "peer_count": 18
             }
@@ -1653,7 +1653,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -1698,7 +1698,7 @@
       "price": 91.85,
       "drawdown_pct": -68.5,
       "ma50": 119.07,
-      "average_dollar_volume_20d": 10412233223.24,
+      "average_dollar_volume_20d": 10414355876.71,
       "price_score": 100.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -1718,13 +1718,13 @@
           "earnings_growth_pct": 6909.6,
           "profit_margin_pct": 67.04,
           "return_on_equity_pct": 141.17,
-          "trailing_pe": 5.87,
-          "ev_to_ebitda": 4.69,
-          "fcf_yield_pct": 10.75,
+          "trailing_pe": 5.78,
+          "ev_to_ebitda": 4.4,
+          "fcf_yield_pct": 11.44,
           "debt_to_equity": 1.11,
           "current_ratio": 2.58,
           "free_cash_flow": 11241124864.0,
-          "market_cap": 104554217472.0
+          "market_cap": 98282102784.0
         },
         "component_scores": {
           "fundamentals_30": 30,
@@ -1766,20 +1766,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 5.87,
-              "sector_median": 18.74,
+              "value": 5.78,
+              "sector_median": 18.7,
               "cheapness_percentile": 91.7,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 4.69,
-              "sector_median": 17.11,
+              "value": 4.4,
+              "sector_median": 16.46,
               "cheapness_percentile": 97.4,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 10.75,
-              "sector_median": 1.95,
+              "value": 11.44,
+              "sector_median": 2.04,
               "cheapness_percentile": 91.7,
               "peer_count": 18
             }
@@ -1799,7 +1799,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -1849,7 +1849,7 @@
       "price": 59.2,
       "drawdown_pct": -58.0,
       "ma50": 67.49,
-      "average_dollar_volume_20d": 5949621286.49,
+      "average_dollar_volume_20d": 5950594830.51,
       "price_score": 99.3,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -1870,21 +1870,21 @@
           "profit_margin_pct": -20.09,
           "return_on_equity_pct": -9.62,
           "trailing_pe": null,
-          "ev_to_ebitda": 17.11,
-          "fcf_yield_pct": 0.26,
+          "ev_to_ebitda": 16.46,
+          "fcf_yield_pct": 0.27,
           "debt_to_equity": 38.11,
           "current_ratio": 2.21,
           "free_cash_flow": 806499968.0,
-          "market_cap": 314648002560.0
+          "market_cap": 302264025088.0
         },
         "component_scores": {
           "fundamentals_30": 10,
-          "valuation_25": 2.6,
+          "valuation_25": 2.8,
           "selloff_20": 19.9,
           "financial_strength_15": 15.0,
           "catalysts_10": null
         },
-        "quant_score_90": 47.5,
+        "quant_score_90": 47.7,
         "data_fields_available": 9,
         "data_fields_required": 7,
         "eligible": true,
@@ -1919,14 +1919,14 @@
           "metrics_available": 2,
           "comparisons": {
             "ev_to_ebitda": {
-              "value": 17.11,
-              "sector_median": 17.11,
+              "value": 16.46,
+              "sector_median": 16.46,
               "cheapness_percentile": 50.0,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 0.26,
-              "sector_median": 1.95,
+              "value": 0.27,
+              "sector_median": 2.04,
               "cheapness_percentile": 13.9,
               "peer_count": 18
             }
@@ -1946,7 +1946,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -2011,13 +2011,13 @@
           "earnings_growth_pct": -32.8,
           "profit_margin_pct": 11.98,
           "return_on_equity_pct": 28.26,
-          "trailing_pe": 8.1,
-          "ev_to_ebitda": 5.0,
-          "fcf_yield_pct": 11.02,
+          "trailing_pe": 8.11,
+          "ev_to_ebitda": 5.08,
+          "fcf_yield_pct": 10.81,
           "debt_to_equity": 46.18,
           "current_ratio": 2.09,
           "free_cash_flow": 1069660480.0,
-          "market_cap": 9706106880.0
+          "market_cap": 9897120768.0
         },
         "component_scores": {
           "fundamentals_30": 8.0,
@@ -2061,20 +2061,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 8.1,
-              "sector_median": 14.19,
+              "value": 8.11,
+              "sector_median": 12.63,
               "cheapness_percentile": 91.7,
               "peer_count": 6
             },
             "ev_to_ebitda": {
-              "value": 5.0,
-              "sector_median": 8.44,
+              "value": 5.08,
+              "sector_median": 8.37,
               "cheapness_percentile": 75.0,
               "peer_count": 6
             },
             "fcf_yield_pct": {
-              "value": 11.02,
-              "sector_median": 10.44,
+              "value": 10.81,
+              "sector_median": 10.42,
               "cheapness_percentile": 62.5,
               "peer_count": 4
             }
@@ -2094,7 +2094,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 144 days ago"
+              "reason": "Latest quarterly period ended 145 days ago"
             },
             {
               "id": "dilution",
@@ -2139,7 +2139,7 @@
       "price": 276.47,
       "drawdown_pct": -58.6,
       "ma50": 309.27,
-      "average_dollar_volume_20d": 1135270766.64,
+      "average_dollar_volume_20d": 1136683528.34,
       "price_score": 98.4,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -2159,13 +2159,13 @@
           "earnings_growth_pct": 62.9,
           "profit_margin_pct": 21.97,
           "return_on_equity_pct": 25.64,
-          "trailing_pe": 15.74,
-          "ev_to_ebitda": 10.47,
-          "fcf_yield_pct": 9.5,
+          "trailing_pe": 15.82,
+          "ev_to_ebitda": 10.53,
+          "fcf_yield_pct": 9.45,
           "debt_to_equity": 42.29,
           "current_ratio": 1.45,
           "free_cash_flow": 6919499776.0,
-          "market_cap": 72841371648.0
+          "market_cap": 73249751040.0
         },
         "component_scores": {
           "fundamentals_30": 26.8,
@@ -2174,7 +2174,7 @@
           "financial_strength_15": 13.2,
           "catalysts_10": null
         },
-        "quant_score_90": 82.7,
+        "quant_score_90": 82.6,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -2207,20 +2207,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 15.74,
-              "sector_median": 18.74,
+              "value": 15.82,
+              "sector_median": 18.7,
               "cheapness_percentile": 58.3,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 10.47,
-              "sector_median": 17.11,
+              "value": 10.53,
+              "sector_median": 16.46,
               "cheapness_percentile": 76.3,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 9.5,
-              "sector_median": 1.95,
+              "value": 9.45,
+              "sector_median": 2.04,
               "cheapness_percentile": 86.1,
               "peer_count": 18
             }
@@ -2240,7 +2240,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 52 days ago"
+              "reason": "Latest quarterly period ended 53 days ago"
             },
             {
               "id": "dilution",
@@ -2290,7 +2290,7 @@
       "price": 191.13,
       "drawdown_pct": -55.8,
       "ma50": 219.56,
-      "average_dollar_volume_20d": 2603282410.81,
+      "average_dollar_volume_20d": 2603403778.37,
       "price_score": 96.6,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -2310,22 +2310,22 @@
           "earnings_growth_pct": 76.6,
           "profit_margin_pct": 32.34,
           "return_on_equity_pct": 70.12,
-          "trailing_pe": 28.48,
-          "ev_to_ebitda": 23.23,
-          "fcf_yield_pct": 1.91,
+          "trailing_pe": 26.84,
+          "ev_to_ebitda": 21.87,
+          "fcf_yield_pct": 2.02,
           "debt_to_equity": 26.86,
           "current_ratio": 2.48,
           "free_cash_flow": 4548759552.0,
-          "market_cap": 238754054144.0
+          "market_cap": 224950697984.0
         },
         "component_scores": {
           "fundamentals_30": 30,
-          "valuation_25": 7.0,
+          "valuation_25": 8.2,
           "selloff_20": 19.3,
           "financial_strength_15": 15.0,
           "catalysts_10": null
         },
-        "quant_score_90": 71.3,
+        "quant_score_90": 72.5,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -2352,26 +2352,26 @@
           "source": "Yahoo Finance quarterly statements accessed through yfinance; verify against SEC filings."
         },
         "sector_valuation": {
-          "status": "more_expensive",
+          "status": "near_median",
           "reason": "Current valuation compared with the enriched selloff candidates in the same sector",
-          "cheapness_percentile": 32.0,
+          "cheapness_percentile": 33.7,
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 28.48,
-              "sector_median": 18.74,
+              "value": 26.84,
+              "sector_median": 18.7,
               "cheapness_percentile": 25.0,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 23.23,
-              "sector_median": 17.11,
-              "cheapness_percentile": 23.7,
+              "value": 21.87,
+              "sector_median": 16.46,
+              "cheapness_percentile": 28.9,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 1.91,
-              "sector_median": 1.95,
+              "value": 2.02,
+              "sector_median": 2.04,
               "cheapness_percentile": 47.2,
               "peer_count": 18
             }
@@ -2391,7 +2391,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -2436,7 +2436,7 @@
       "price": 317.75,
       "drawdown_pct": -55.9,
       "ma50": 359.74,
-      "average_dollar_volume_20d": 2606008949.49,
+      "average_dollar_volume_20d": 2606178945.74,
       "price_score": 95.6,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -2456,22 +2456,22 @@
           "earnings_growth_pct": 43.3,
           "profit_margin_pct": 29.29,
           "return_on_equity_pct": 43.37,
-          "trailing_pe": 25.04,
-          "ev_to_ebitda": 20.81,
-          "fcf_yield_pct": 0.96,
+          "trailing_pe": 23.77,
+          "ev_to_ebitda": 19.64,
+          "fcf_yield_pct": 1.01,
           "debt_to_equity": 27.99,
           "current_ratio": 2.34,
           "free_cash_flow": 2394249984.0,
-          "market_cap": 250109771776.0
+          "market_cap": 236094980096.0
         },
         "component_scores": {
           "fundamentals_30": 30,
-          "valuation_25": 7.8,
+          "valuation_25": 8.7,
           "selloff_20": 19.1,
           "financial_strength_15": 15.0,
           "catalysts_10": null
         },
-        "quant_score_90": 71.9,
+        "quant_score_90": 72.8,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -2504,20 +2504,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 25.04,
-              "sector_median": 18.74,
+              "value": 23.77,
+              "sector_median": 18.7,
               "cheapness_percentile": 36.1,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 20.81,
-              "sector_median": 17.11,
+              "value": 19.64,
+              "sector_median": 16.46,
               "cheapness_percentile": 44.7,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 0.96,
-              "sector_median": 1.95,
+              "value": 1.01,
+              "sector_median": 2.04,
               "cheapness_percentile": 30.6,
               "peer_count": 18
             }
@@ -2537,7 +2537,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 144 days ago"
+              "reason": "Latest quarterly period ended 145 days ago"
             },
             {
               "id": "dilution",
@@ -2602,22 +2602,22 @@
           "earnings_growth_pct": null,
           "profit_margin_pct": 11.08,
           "return_on_equity_pct": 7.05,
-          "trailing_pe": 21.49,
-          "ev_to_ebitda": 7.43,
-          "fcf_yield_pct": 12.58,
+          "trailing_pe": 19.98,
+          "ev_to_ebitda": 7.34,
+          "fcf_yield_pct": 12.78,
           "debt_to_equity": 18.47,
           "current_ratio": 2.34,
           "free_cash_flow": 1250136064.0,
-          "market_cap": 9941149696.0
+          "market_cap": 9784197120.0
         },
         "component_scores": {
           "fundamentals_30": 13.7,
-          "valuation_25": 21.6,
+          "valuation_25": 22.1,
           "selloff_20": 19.1,
           "financial_strength_15": 15.0,
           "catalysts_10": null
         },
-        "quant_score_90": 69.4,
+        "quant_score_90": 69.9,
         "data_fields_available": 9,
         "data_fields_required": 7,
         "eligible": true,
@@ -2664,7 +2664,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -2729,22 +2729,22 @@
           "earnings_growth_pct": -96.9,
           "profit_margin_pct": 2.75,
           "return_on_equity_pct": 3.85,
-          "trailing_pe": 18.28,
-          "ev_to_ebitda": 14.39,
+          "trailing_pe": 11.98,
+          "ev_to_ebitda": 14.37,
           "fcf_yield_pct": null,
           "debt_to_equity": 29.02,
           "current_ratio": 11.41,
           "free_cash_flow": null,
-          "market_cap": 14959167488.0
+          "market_cap": 14930618368.0
         },
         "component_scores": {
           "fundamentals_30": 1.5,
-          "valuation_25": 10.9,
+          "valuation_25": 13.1,
           "selloff_20": 18.8,
           "financial_strength_15": 10,
           "catalysts_10": null
         },
-        "quant_score_90": 41.1,
+        "quant_score_90": 43.4,
         "data_fields_available": 8,
         "data_fields_required": 7,
         "eligible": true,
@@ -2773,20 +2773,20 @@
           "source": "Yahoo Finance quarterly statements accessed through yfinance; verify against SEC filings."
         },
         "sector_valuation": {
-          "status": "more_expensive",
+          "status": "near_median",
           "reason": "Current valuation compared with the enriched selloff candidates in the same sector",
-          "cheapness_percentile": 8.3,
+          "cheapness_percentile": 33.3,
           "metrics_available": 2,
           "comparisons": {
             "trailing_pe": {
-              "value": 18.28,
-              "sector_median": 14.19,
-              "cheapness_percentile": 8.3,
+              "value": 11.98,
+              "sector_median": 12.63,
+              "cheapness_percentile": 58.3,
               "peer_count": 6
             },
             "ev_to_ebitda": {
-              "value": 14.39,
-              "sector_median": 8.44,
+              "value": 14.37,
+              "sector_median": 8.37,
               "cheapness_percentile": 8.3,
               "peer_count": 6
             }
@@ -2806,7 +2806,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 113 days ago"
+              "reason": "Latest quarterly period ended 114 days ago"
             },
             {
               "id": "dilution",
@@ -2851,7 +2851,7 @@
       "price": 13.06,
       "drawdown_pct": -55.4,
       "ma50": 14.45,
-      "average_dollar_volume_20d": 706066326.72,
+      "average_dollar_volume_20d": 706155918.32,
       "price_score": 92.7,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -2871,22 +2871,22 @@
           "earnings_growth_pct": 64.4,
           "profit_margin_pct": 15.75,
           "return_on_equity_pct": 7.35,
-          "trailing_pe": 23.75,
+          "trailing_pe": 23.6,
           "ev_to_ebitda": null,
           "fcf_yield_pct": null,
           "debt_to_equity": 35.25,
           "current_ratio": 1.09,
           "free_cash_flow": null,
-          "market_cap": 16949795840.0
+          "market_cap": 16845967360.0
         },
         "component_scores": {
           "fundamentals_30": 25.4,
-          "valuation_25": 5.8,
+          "valuation_25": 5.9,
           "selloff_20": 18.5,
           "financial_strength_15": 7.2,
           "catalysts_10": null
         },
-        "quant_score_90": 56.9,
+        "quant_score_90": 57.0,
         "data_fields_available": 7,
         "data_fields_required": 7,
         "eligible": true,
@@ -2937,7 +2937,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -3002,13 +3002,13 @@
           "earnings_growth_pct": null,
           "profit_margin_pct": 3.74,
           "return_on_equity_pct": 12.7,
-          "trailing_pe": 10.5,
-          "ev_to_ebitda": 3.94,
-          "fcf_yield_pct": 20.4,
+          "trailing_pe": 10.28,
+          "ev_to_ebitda": 3.89,
+          "fcf_yield_pct": 20.83,
           "debt_to_equity": 64.8,
           "current_ratio": 1.97,
           "free_cash_flow": 1552000000.0,
-          "market_cap": 7609346560.0
+          "market_cap": 7451451392.0
         },
         "component_scores": {
           "fundamentals_30": 6.4,
@@ -3050,20 +3050,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 10.5,
-              "sector_median": 14.19,
+              "value": 10.28,
+              "sector_median": 12.63,
               "cheapness_percentile": 75.0,
               "peer_count": 6
             },
             "ev_to_ebitda": {
-              "value": 3.94,
-              "sector_median": 8.44,
+              "value": 3.89,
+              "sector_median": 8.37,
               "cheapness_percentile": 91.7,
               "peer_count": 6
             },
             "fcf_yield_pct": {
-              "value": 20.4,
-              "sector_median": 10.44,
+              "value": 20.83,
+              "sector_median": 10.42,
               "cheapness_percentile": 87.5,
               "peer_count": 4
             }
@@ -3083,7 +3083,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -3148,22 +3148,22 @@
           "earnings_growth_pct": 56.0,
           "profit_margin_pct": 12.13,
           "return_on_equity_pct": 17.88,
-          "trailing_pe": 45.01,
-          "ev_to_ebitda": 23.0,
-          "fcf_yield_pct": 0.91,
+          "trailing_pe": 43.32,
+          "ev_to_ebitda": 22.27,
+          "fcf_yield_pct": 0.94,
           "debt_to_equity": 64.19,
           "current_ratio": 1.72,
           "free_cash_flow": 870124992.0,
-          "market_cap": 95382945792.0
+          "market_cap": 92161302528.0
         },
         "component_scores": {
           "fundamentals_30": 26.0,
-          "valuation_25": 1.7,
+          "valuation_25": 2.0,
           "selloff_20": 17.9,
           "financial_strength_15": 13.2,
           "catalysts_10": null
         },
-        "quant_score_90": 58.9,
+        "quant_score_90": 59.1,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -3192,24 +3192,24 @@
         "sector_valuation": {
           "status": "more_expensive",
           "reason": "Current valuation compared with the enriched selloff candidates in the same sector",
-          "cheapness_percentile": 22.6,
+          "cheapness_percentile": 20.9,
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 45.01,
-              "sector_median": 18.74,
+              "value": 43.32,
+              "sector_median": 18.7,
               "cheapness_percentile": 13.9,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 23.0,
-              "sector_median": 17.11,
-              "cheapness_percentile": 28.9,
+              "value": 22.27,
+              "sector_median": 16.46,
+              "cheapness_percentile": 23.7,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 0.91,
-              "sector_median": 1.95,
+              "value": 0.94,
+              "sector_median": 2.04,
               "cheapness_percentile": 25.0,
               "peer_count": 18
             }
@@ -3229,7 +3229,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -3274,7 +3274,7 @@
       "price": 155.35,
       "drawdown_pct": -41.1,
       "ma50": 205.71,
-      "average_dollar_volume_20d": 1801356674.23,
+      "average_dollar_volume_20d": 1801442893.48,
       "price_score": 86.1,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -3294,17 +3294,17 @@
           "earnings_growth_pct": 12.8,
           "profit_margin_pct": 21.21,
           "return_on_equity_pct": 19.03,
-          "trailing_pe": 13.85,
-          "ev_to_ebitda": 12.11,
-          "fcf_yield_pct": 13.88,
+          "trailing_pe": 13.79,
+          "ev_to_ebitda": 12.07,
+          "fcf_yield_pct": 13.93,
           "debt_to_equity": 103.17,
           "current_ratio": 0.73,
           "free_cash_flow": 17157874688.0,
-          "market_cap": 123658608640.0
+          "market_cap": 123133239296.0
         },
         "component_scores": {
           "fundamentals_30": 22.7,
-          "valuation_25": 23.1,
+          "valuation_25": 23.2,
           "selloff_20": 17.2,
           "financial_strength_15": 8.7,
           "catalysts_10": null
@@ -3344,20 +3344,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 13.85,
-              "sector_median": 18.74,
+              "value": 13.79,
+              "sector_median": 18.7,
               "cheapness_percentile": 69.4,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 12.11,
-              "sector_median": 17.11,
+              "value": 12.07,
+              "sector_median": 16.46,
               "cheapness_percentile": 71.1,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 13.88,
-              "sector_median": 1.95,
+              "value": 13.93,
+              "sector_median": 2.04,
               "cheapness_percentile": 97.2,
               "peer_count": 18
             }
@@ -3377,7 +3377,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 144 days ago"
+              "reason": "Latest quarterly period ended 145 days ago"
             },
             {
               "id": "dilution",
@@ -3422,7 +3422,7 @@
       "price": 153.15,
       "drawdown_pct": -51.9,
       "ma50": 163.79,
-      "average_dollar_volume_20d": 369706429.18,
+      "average_dollar_volume_20d": 369802913.68,
       "price_score": 84.3,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -3442,13 +3442,13 @@
           "earnings_growth_pct": 25.0,
           "profit_margin_pct": 37.12,
           "return_on_equity_pct": 18.71,
-          "trailing_pe": 8.78,
-          "ev_to_ebitda": 6.11,
-          "fcf_yield_pct": 4.18,
+          "trailing_pe": 8.81,
+          "ev_to_ebitda": 6.08,
+          "fcf_yield_pct": 4.2,
           "debt_to_equity": 2.99,
           "current_ratio": 2.57,
           "free_cash_flow": 687752768.0,
-          "market_cap": 16460737536.0
+          "market_cap": 16374754304.0
         },
         "component_scores": {
           "fundamentals_30": 18.7,
@@ -3492,20 +3492,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 8.78,
-              "sector_median": 18.74,
+              "value": 8.81,
+              "sector_median": 18.7,
               "cheapness_percentile": 86.1,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 6.11,
-              "sector_median": 17.11,
+              "value": 6.08,
+              "sector_median": 16.46,
               "cheapness_percentile": 86.8,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 4.18,
-              "sector_median": 1.95,
+              "value": 4.2,
+              "sector_median": 2.04,
               "cheapness_percentile": 69.4,
               "peer_count": 18
             }
@@ -3525,7 +3525,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -3590,22 +3590,22 @@
           "earnings_growth_pct": 74.9,
           "profit_margin_pct": 32.1,
           "return_on_equity_pct": 32.03,
-          "trailing_pe": 23.15,
-          "ev_to_ebitda": 20.44,
-          "fcf_yield_pct": 3.71,
+          "trailing_pe": 23.31,
+          "ev_to_ebitda": 20.6,
+          "fcf_yield_pct": 3.68,
           "debt_to_equity": 0.88,
           "current_ratio": 10.8,
           "free_cash_flow": 811615232.0,
-          "market_cap": 21904553984.0
+          "market_cap": 22057097216.0
         },
         "component_scores": {
           "fundamentals_30": 30,
-          "valuation_25": 12.0,
+          "valuation_25": 11.8,
           "selloff_20": 16.9,
           "financial_strength_15": 15.0,
           "catalysts_10": null
         },
-        "quant_score_90": 73.8,
+        "quant_score_90": 73.7,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -3654,7 +3654,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -3704,7 +3704,7 @@
       "price": 32.39,
       "drawdown_pct": -49.3,
       "ma50": 36.07,
-      "average_dollar_volume_20d": 925922107.24,
+      "average_dollar_volume_20d": 926165518.08,
       "price_score": 84.1,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -3724,17 +3724,17 @@
           "earnings_growth_pct": -31.1,
           "profit_margin_pct": 6.39,
           "return_on_equity_pct": 19.19,
-          "trailing_pe": 18.2,
-          "ev_to_ebitda": 10.79,
+          "trailing_pe": 18.33,
+          "ev_to_ebitda": 10.87,
           "fcf_yield_pct": null,
           "debt_to_equity": 63.57,
           "current_ratio": 2.21,
           "free_cash_flow": null,
-          "market_cap": 48109150208.0
+          "market_cap": 48450772992.0
         },
         "component_scores": {
           "fundamentals_30": 5.4,
-          "valuation_25": 12.0,
+          "valuation_25": 11.9,
           "selloff_20": 16.8,
           "financial_strength_15": 9.1,
           "catalysts_10": null
@@ -3770,18 +3770,18 @@
         "sector_valuation": {
           "status": "more_expensive",
           "reason": "Current valuation compared with the enriched selloff candidates in the same sector",
-          "cheapness_percentile": 25.0,
+          "cheapness_percentile": 16.7,
           "metrics_available": 2,
           "comparisons": {
             "trailing_pe": {
-              "value": 18.2,
-              "sector_median": 14.19,
-              "cheapness_percentile": 25.0,
+              "value": 18.33,
+              "sector_median": 12.63,
+              "cheapness_percentile": 8.3,
               "peer_count": 6
             },
             "ev_to_ebitda": {
-              "value": 10.79,
-              "sector_median": 8.44,
+              "value": 10.87,
+              "sector_median": 8.37,
               "cheapness_percentile": 25.0,
               "peer_count": 6
             }
@@ -3801,7 +3801,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 113 days ago"
+              "reason": "Latest quarterly period ended 114 days ago"
             },
             {
               "id": "dilution",
@@ -3866,13 +3866,13 @@
           "earnings_growth_pct": -45.5,
           "profit_margin_pct": 17.13,
           "return_on_equity_pct": 11.35,
-          "trailing_pe": 226.67,
-          "ev_to_ebitda": 184.34,
-          "fcf_yield_pct": 0.54,
+          "trailing_pe": 215.09,
+          "ev_to_ebitda": 174.79,
+          "fcf_yield_pct": 0.57,
           "debt_to_equity": 5.5,
           "current_ratio": 6.35,
           "free_cash_flow": 1137250048.0,
-          "market_cap": 211003998208.0
+          "market_cap": 200229109760.0
         },
         "component_scores": {
           "fundamentals_30": 16.6,
@@ -3930,7 +3930,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -3995,22 +3995,22 @@
           "earnings_growth_pct": 189.3,
           "profit_margin_pct": 27.46,
           "return_on_equity_pct": 42.72,
-          "trailing_pe": 28.08,
-          "ev_to_ebitda": 21.45,
-          "fcf_yield_pct": 1.58,
+          "trailing_pe": 25.74,
+          "ev_to_ebitda": 19.65,
+          "fcf_yield_pct": 1.72,
           "debt_to_equity": 3.67,
           "current_ratio": 2.08,
           "free_cash_flow": 600952640.0,
-          "market_cap": 38142836736.0
+          "market_cap": 34959454208.0
         },
         "component_scores": {
           "fundamentals_30": 30,
-          "valuation_25": 7.3,
+          "valuation_25": 8.8,
           "selloff_20": 16.3,
           "financial_strength_15": 15.0,
           "catalysts_10": null
         },
-        "quant_score_90": 68.6,
+        "quant_score_90": 70.1,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -4045,20 +4045,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 28.08,
-              "sector_median": 18.74,
+              "value": 25.74,
+              "sector_median": 18.7,
               "cheapness_percentile": 30.6,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 21.45,
-              "sector_median": 17.11,
+              "value": 19.65,
+              "sector_median": 16.46,
               "cheapness_percentile": 39.5,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 1.58,
-              "sector_median": 1.95,
+              "value": 1.72,
+              "sector_median": 2.04,
               "cheapness_percentile": 41.7,
               "peer_count": 18
             }
@@ -4078,7 +4078,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -4123,7 +4123,7 @@
       "price": 45.54,
       "drawdown_pct": -53.8,
       "ma50": 44.25,
-      "average_dollar_volume_20d": 695340029.18,
+      "average_dollar_volume_20d": 696160432.3,
       "price_score": 80.8,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -4143,22 +4143,22 @@
           "earnings_growth_pct": -21.5,
           "profit_margin_pct": 16.62,
           "return_on_equity_pct": 14.12,
-          "trailing_pe": 19.13,
-          "ev_to_ebitda": 13.93,
-          "fcf_yield_pct": 3.78,
+          "trailing_pe": 19.51,
+          "ev_to_ebitda": 14.01,
+          "fcf_yield_pct": 3.75,
           "debt_to_equity": 46.2,
           "current_ratio": 1.36,
           "free_cash_flow": 2491875072.0,
-          "market_cap": 66009014272.0
+          "market_cap": 66458349568.0
         },
         "component_scores": {
           "fundamentals_30": 9.5,
-          "valuation_25": 15.4,
+          "valuation_25": 15.2,
           "selloff_20": 16.2,
           "financial_strength_15": 12.8,
           "catalysts_10": null
         },
-        "quant_score_90": 53.9,
+        "quant_score_90": 53.8,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -4175,9 +4175,9 @@
             "net_income_latest": 582000000.0,
             "net_income_year_ago": 755000000.0,
             "free_cash_flow_latest": 797000000.0,
-            "free_cash_flow_yoy_pct": -23.44,
-            "debt_yoy_pct": -0.62,
-            "shares_yoy_pct": -2.09
+            "free_cash_flow_yoy_pct": -26.68,
+            "debt_yoy_pct": -0.77,
+            "shares_yoy_pct": -2.21
           },
           "fields_available": 6,
           "value_trap_flags": [],
@@ -4205,12 +4205,12 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
               "status": "clear",
-              "reason": "Share-count change was -2.1% year over year"
+              "reason": "Share-count change was -2.2% year over year"
             },
             {
               "id": "leverage",
@@ -4270,13 +4270,13 @@
           "earnings_growth_pct": 1029.6,
           "profit_margin_pct": 13.12,
           "return_on_equity_pct": 28.93,
-          "trailing_pe": 50.53,
-          "ev_to_ebitda": 36.38,
-          "fcf_yield_pct": 0.84,
+          "trailing_pe": 46.81,
+          "ev_to_ebitda": 33.77,
+          "fcf_yield_pct": 0.91,
           "debt_to_equity": 105.8,
           "current_ratio": 3.37,
           "free_cash_flow": 350984128.0,
-          "market_cap": 41612460032.0
+          "market_cap": 38550634496.0
         },
         "component_scores": {
           "fundamentals_30": 28.3,
@@ -4285,7 +4285,7 @@
           "financial_strength_15": 12.5,
           "catalysts_10": null
         },
-        "quant_score_90": 57.8,
+        "quant_score_90": 57.9,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -4320,20 +4320,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 50.53,
-              "sector_median": 18.74,
+              "value": 46.81,
+              "sector_median": 18.7,
               "cheapness_percentile": 8.3,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 36.38,
-              "sector_median": 17.11,
+              "value": 33.77,
+              "sector_median": 16.46,
               "cheapness_percentile": 7.9,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 0.84,
-              "sector_median": 1.95,
+              "value": 0.91,
+              "sector_median": 2.04,
               "cheapness_percentile": 19.4,
               "peer_count": 18
             }
@@ -4353,7 +4353,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 144 days ago"
+              "reason": "Latest quarterly period ended 145 days ago"
             },
             {
               "id": "dilution",
@@ -4420,11 +4420,11 @@
           "return_on_equity_pct": 12.18,
           "trailing_pe": 11.45,
           "ev_to_ebitda": 6.12,
-          "fcf_yield_pct": 11.63,
+          "fcf_yield_pct": 11.64,
           "debt_to_equity": 120.55,
           "current_ratio": 1.78,
           "free_cash_flow": 1778625024.0,
-          "market_cap": 15289369600.0
+          "market_cap": 15286137856.0
         },
         "component_scores": {
           "fundamentals_30": 9.4,
@@ -4480,7 +4480,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -4545,22 +4545,22 @@
           "earnings_growth_pct": 37.6,
           "profit_margin_pct": 60.71,
           "return_on_equity_pct": 37.07,
-          "trailing_pe": 32.64,
-          "ev_to_ebitda": 23.12,
-          "fcf_yield_pct": 0.43,
+          "trailing_pe": 32.49,
+          "ev_to_ebitda": 23.15,
+          "fcf_yield_pct": 0.42,
           "debt_to_equity": 0.98,
           "current_ratio": 5.41,
           "free_cash_flow": 81014624.0,
-          "market_cap": 19045978112.0
+          "market_cap": 19070808064.0
         },
         "component_scores": {
           "fundamentals_30": 30,
-          "valuation_25": 3.7,
+          "valuation_25": 3.8,
           "selloff_20": 15.9,
           "financial_strength_15": 15.0,
           "catalysts_10": null
         },
-        "quant_score_90": 64.6,
+        "quant_score_90": 64.7,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -4607,7 +4607,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -4672,22 +4672,22 @@
           "earnings_growth_pct": 38.8,
           "profit_margin_pct": 36.25,
           "return_on_equity_pct": 91.38,
-          "trailing_pe": 36.49,
-          "ev_to_ebitda": 29.31,
-          "fcf_yield_pct": 1.47,
+          "trailing_pe": 34.77,
+          "ev_to_ebitda": 27.6,
+          "fcf_yield_pct": 1.56,
           "debt_to_equity": 91.86,
           "current_ratio": 2.76,
           "free_cash_flow": 2816840192.0,
-          "market_cap": 191587581952.0
+          "market_cap": 180323483648.0
         },
         "component_scores": {
           "fundamentals_30": 30,
-          "valuation_25": 3.1,
+          "valuation_25": 3.8,
           "selloff_20": 15.8,
           "financial_strength_15": 13.1,
           "catalysts_10": null
         },
-        "quant_score_90": 62.0,
+        "quant_score_90": 62.7,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -4720,20 +4720,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 36.49,
-              "sector_median": 18.74,
+              "value": 34.77,
+              "sector_median": 18.7,
               "cheapness_percentile": 19.4,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 29.31,
-              "sector_median": 17.11,
+              "value": 27.6,
+              "sector_median": 16.46,
               "cheapness_percentile": 13.2,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 1.47,
-              "sector_median": 1.95,
+              "value": 1.56,
+              "sector_median": 2.04,
               "cheapness_percentile": 36.1,
               "peer_count": 18
             }
@@ -4753,7 +4753,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -4798,7 +4798,7 @@
       "price": 141.44,
       "drawdown_pct": -40.8,
       "ma50": 172.17,
-      "average_dollar_volume_20d": 44541907678.65,
+      "average_dollar_volume_20d": 44571586741.56,
       "price_score": 79.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -4818,22 +4818,22 @@
           "earnings_growth_pct": 107.7,
           "profit_margin_pct": 62.53,
           "return_on_equity_pct": 117.36,
-          "trailing_pe": 14.83,
-          "ev_to_ebitda": 13.8,
-          "fcf_yield_pct": 2.28,
+          "trailing_pe": 14.49,
+          "ev_to_ebitda": 13.15,
+          "fcf_yield_pct": 2.39,
           "debt_to_equity": 14.52,
           "current_ratio": 4.08,
           "free_cash_flow": 77337624576.0,
-          "market_cap": 3394560065536.0
+          "market_cap": 3238319882240.0
         },
         "component_scores": {
           "fundamentals_30": 30,
-          "valuation_25": 15.1,
+          "valuation_25": 15.6,
           "selloff_20": 15.8,
           "financial_strength_15": 15.0,
           "catalysts_10": null
         },
-        "quant_score_90": 75.9,
+        "quant_score_90": 76.4,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -4864,24 +4864,24 @@
         "sector_valuation": {
           "status": "near_median",
           "reason": "Current valuation compared with the enriched selloff candidates in the same sector",
-          "cheapness_percentile": 60.9,
+          "cheapness_percentile": 62.7,
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 14.83,
-              "sector_median": 18.74,
+              "value": 14.49,
+              "sector_median": 18.7,
               "cheapness_percentile": 63.9,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 13.8,
-              "sector_median": 17.11,
-              "cheapness_percentile": 60.5,
+              "value": 13.15,
+              "sector_median": 16.46,
+              "cheapness_percentile": 65.8,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 2.28,
-              "sector_median": 1.95,
+              "value": 2.39,
+              "sector_median": 2.04,
               "cheapness_percentile": 58.3,
               "peer_count": 18
             }
@@ -4901,7 +4901,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 144 days ago"
+              "reason": "Latest quarterly period ended 145 days ago"
             },
             {
               "id": "dilution",
@@ -4971,22 +4971,22 @@
           "earnings_growth_pct": 63.7,
           "profit_margin_pct": 13.44,
           "return_on_equity_pct": 28.93,
-          "trailing_pe": 22.71,
-          "ev_to_ebitda": 14.9,
-          "fcf_yield_pct": 1.15,
+          "trailing_pe": 22.67,
+          "ev_to_ebitda": 14.54,
+          "fcf_yield_pct": 1.18,
           "debt_to_equity": 65.76,
           "current_ratio": 2.51,
           "free_cash_flow": 113512496.0,
-          "market_cap": 9876355072.0
+          "market_cap": 9623843840.0
         },
         "component_scores": {
           "fundamentals_30": 28.0,
-          "valuation_25": 10.6,
+          "valuation_25": 10.7,
           "selloff_20": 15.8,
           "financial_strength_15": 14.0,
           "catalysts_10": null
         },
-        "quant_score_90": 68.4,
+        "quant_score_90": 68.6,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -5033,7 +5033,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -5076,10 +5076,10 @@
       "industry": "Application Software",
       "cik": 796343,
       "price": 202.61,
-      "drawdown_pct": -43.3,
+      "drawdown_pct": -42.7,
       "ma50": 232.7,
-      "average_dollar_volume_20d": 1241765153.26,
-      "price_score": 77.9,
+      "average_dollar_volume_20d": 1242203803.91,
+      "price_score": 77.0,
       "price_date": "2026-12-21",
       "price_signals": {
         "status": "mixed",
@@ -5098,22 +5098,22 @@
           "earnings_growth_pct": 7.8,
           "profit_margin_pct": 27.37,
           "return_on_equity_pct": 61.33,
-          "trailing_pe": 10.95,
-          "ev_to_ebitda": 7.74,
+          "trailing_pe": 11.27,
+          "ev_to_ebitda": 7.87,
           "fcf_yield_pct": null,
           "debt_to_equity": 53.8,
           "current_ratio": 0.8,
           "free_cash_flow": null,
-          "market_cap": 78855815168.0
+          "market_cap": 80132390912.0
         },
         "component_scores": {
           "fundamentals_30": 21.4,
           "valuation_25": 15,
-          "selloff_20": 15.6,
+          "selloff_20": 15.4,
           "financial_strength_15": 5.8,
           "catalysts_10": null
         },
-        "quant_score_90": 57.8,
+        "quant_score_90": 57.6,
         "data_fields_available": 8,
         "data_fields_required": 7,
         "eligible": true,
@@ -5146,14 +5146,14 @@
           "metrics_available": 2,
           "comparisons": {
             "trailing_pe": {
-              "value": 10.95,
-              "sector_median": 18.74,
+              "value": 11.27,
+              "sector_median": 18.7,
               "cheapness_percentile": 80.6,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 7.74,
-              "sector_median": 17.11,
+              "value": 7.87,
+              "sector_median": 16.46,
               "cheapness_percentile": 81.6,
               "peer_count": 19
             }
@@ -5173,7 +5173,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 113 days ago"
+              "reason": "Latest quarterly period ended 114 days ago"
             },
             {
               "id": "dilution",
@@ -5218,7 +5218,7 @@
       "price": 33.13,
       "drawdown_pct": -51.2,
       "ma50": 31.61,
-      "average_dollar_volume_20d": 163734455.69,
+      "average_dollar_volume_20d": 163858858.85,
       "price_score": 76.8,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -5238,22 +5238,22 @@
           "earnings_growth_pct": null,
           "profit_margin_pct": 4.87,
           "return_on_equity_pct": 2.15,
-          "trailing_pe": 77.05,
-          "ev_to_ebitda": 25.12,
-          "fcf_yield_pct": 3.32,
+          "trailing_pe": 74.77,
+          "ev_to_ebitda": 24.42,
+          "fcf_yield_pct": 3.42,
           "debt_to_equity": 14.66,
           "current_ratio": 1.32,
           "free_cash_flow": 442449984.0,
-          "market_cap": 13329436672.0
+          "market_cap": 12935146496.0
         },
         "component_scores": {
           "fundamentals_30": 9.3,
-          "valuation_25": 4.2,
+          "valuation_25": 4.5,
           "selloff_20": 15.4,
           "financial_strength_15": 12.9,
           "catalysts_10": null
         },
-        "quant_score_90": 41.7,
+        "quant_score_90": 42.0,
         "data_fields_available": 9,
         "data_fields_required": 7,
         "eligible": true,
@@ -5300,7 +5300,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -5345,7 +5345,7 @@
       "price": 26.45,
       "drawdown_pct": -47.3,
       "ma50": 28.05,
-      "average_dollar_volume_20d": 828174479.82,
+      "average_dollar_volume_20d": 828248804.33,
       "price_score": 76.6,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -5365,13 +5365,13 @@
           "earnings_growth_pct": 581.3,
           "profit_margin_pct": 6.77,
           "return_on_equity_pct": 32.37,
-          "trailing_pe": 5.76,
-          "ev_to_ebitda": 5.26,
-          "fcf_yield_pct": -46.98,
+          "trailing_pe": 5.48,
+          "ev_to_ebitda": 5.19,
+          "fcf_yield_pct": -47.83,
           "debt_to_equity": 57.12,
           "current_ratio": 3.02,
           "free_cash_flow": -8191506944.0,
-          "market_cap": 17436565504.0
+          "market_cap": 17126727680.0
         },
         "component_scores": {
           "fundamentals_30": 26.7,
@@ -5417,20 +5417,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 5.76,
-              "sector_median": 18.74,
+              "value": 5.48,
+              "sector_median": 18.7,
               "cheapness_percentile": 97.2,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 5.26,
-              "sector_median": 17.11,
+              "value": 5.19,
+              "sector_median": 16.46,
               "cheapness_percentile": 92.1,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": -46.98,
-              "sector_median": 1.95,
+              "value": -47.83,
+              "sector_median": 2.04,
               "cheapness_percentile": 2.8,
               "peer_count": 18
             }
@@ -5450,7 +5450,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -5515,22 +5515,22 @@
           "earnings_growth_pct": 334.8,
           "profit_margin_pct": 21.82,
           "return_on_equity_pct": 14.92,
-          "trailing_pe": 21.64,
-          "ev_to_ebitda": 43.9,
-          "fcf_yield_pct": 3.91,
+          "trailing_pe": 21.1,
+          "ev_to_ebitda": 43.06,
+          "fcf_yield_pct": 3.98,
           "debt_to_equity": 11.53,
           "current_ratio": 4.47,
           "free_cash_flow": 1077864576.0,
-          "market_cap": 27593719808.0
+          "market_cap": 27098572800.0
         },
         "component_scores": {
           "fundamentals_30": 27.9,
-          "valuation_25": 11.4,
+          "valuation_25": 11.7,
           "selloff_20": 15.3,
           "financial_strength_15": 15.0,
           "catalysts_10": null
         },
-        "quant_score_90": 69.7,
+        "quant_score_90": 70.0,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -5563,20 +5563,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 21.64,
-              "sector_median": 18.74,
+              "value": 21.1,
+              "sector_median": 18.7,
               "cheapness_percentile": 41.7,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 43.9,
-              "sector_median": 17.11,
+              "value": 43.06,
+              "sector_median": 16.46,
               "cheapness_percentile": 2.6,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 3.91,
-              "sector_median": 1.95,
+              "value": 3.98,
+              "sector_median": 2.04,
               "cheapness_percentile": 63.9,
               "peer_count": 18
             }
@@ -5596,7 +5596,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -5641,7 +5641,7 @@
       "price": 120.98,
       "drawdown_pct": -50.9,
       "ma50": 117.96,
-      "average_dollar_volume_20d": 4240227272.05,
+      "average_dollar_volume_20d": 4240910809.07,
       "price_score": 76.3,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -5661,22 +5661,22 @@
           "earnings_growth_pct": -24.8,
           "profit_margin_pct": 22.8,
           "return_on_equity_pct": 31.64,
-          "trailing_pe": 20.57,
-          "ev_to_ebitda": 13.58,
-          "fcf_yield_pct": -14.18,
+          "trailing_pe": 20.15,
+          "ev_to_ebitda": 13.35,
+          "fcf_yield_pct": -14.53,
           "debt_to_equity": 229.9,
           "current_ratio": 0.96,
           "free_cash_flow": -53859749888.0,
-          "market_cap": 379810316288.0
+          "market_cap": 370643107840.0
         },
         "component_scores": {
           "fundamentals_30": 20,
-          "valuation_25": 10.3,
+          "valuation_25": 10.5,
           "selloff_20": 15.3,
           "financial_strength_15": 0.8,
           "catalysts_10": null
         },
-        "quant_score_90": 46.4,
+        "quant_score_90": 46.6,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -5709,24 +5709,24 @@
         "sector_valuation": {
           "status": "near_median",
           "reason": "Current valuation compared with the enriched selloff candidates in the same sector",
-          "cheapness_percentile": 40.4,
+          "cheapness_percentile": 38.7,
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 20.57,
-              "sector_median": 18.74,
+              "value": 20.15,
+              "sector_median": 18.7,
               "cheapness_percentile": 47.2,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 13.58,
-              "sector_median": 17.11,
-              "cheapness_percentile": 65.8,
+              "value": 13.35,
+              "sector_median": 16.46,
+              "cheapness_percentile": 60.5,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": -14.18,
-              "sector_median": 1.95,
+              "value": -14.53,
+              "sector_median": 2.04,
               "cheapness_percentile": 8.3,
               "peer_count": 18
             }
@@ -5746,7 +5746,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 113 days ago"
+              "reason": "Latest quarterly period ended 114 days ago"
             },
             {
               "id": "dilution",
@@ -5791,7 +5791,7 @@
       "price": 366.45,
       "drawdown_pct": -50.9,
       "ma50": 326.33,
-      "average_dollar_volume_20d": 2216544466.74,
+      "average_dollar_volume_20d": 2216746014.25,
       "price_score": 76.3,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -5811,22 +5811,22 @@
           "earnings_growth_pct": 50.9,
           "profit_margin_pct": 69.2,
           "return_on_equity_pct": 129.6,
-          "trailing_pe": 13.42,
-          "ev_to_ebitda": 21.67,
-          "fcf_yield_pct": 1.99,
+          "trailing_pe": 12.36,
+          "ev_to_ebitda": 20.78,
+          "fcf_yield_pct": 2.07,
           "debt_to_equity": 9.86,
           "current_ratio": 1.43,
           "free_cash_flow": 2729499904.0,
-          "market_cap": 137170763776.0
+          "market_cap": 131574628352.0
         },
         "component_scores": {
           "fundamentals_30": 30,
-          "valuation_25": 13.0,
+          "valuation_25": 13.7,
           "selloff_20": 15.3,
           "financial_strength_15": 13.3,
           "catalysts_10": null
         },
-        "quant_score_90": 71.5,
+        "quant_score_90": 72.2,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -5861,20 +5861,20 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 13.42,
-              "sector_median": 18.74,
+              "value": 12.36,
+              "sector_median": 18.7,
               "cheapness_percentile": 75.0,
               "peer_count": 18
             },
             "ev_to_ebitda": {
-              "value": 21.67,
-              "sector_median": 17.11,
+              "value": 20.78,
+              "sector_median": 16.46,
               "cheapness_percentile": 34.2,
               "peer_count": 19
             },
             "fcf_yield_pct": {
-              "value": 1.99,
-              "sector_median": 1.95,
+              "value": 2.07,
+              "sector_median": 2.04,
               "cheapness_percentile": 52.8,
               "peer_count": 18
             }
@@ -5894,7 +5894,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
@@ -5959,22 +5959,22 @@
           "earnings_growth_pct": -20.4,
           "profit_margin_pct": 11.12,
           "return_on_equity_pct": 28.3,
-          "trailing_pe": 13.8,
-          "ev_to_ebitda": 8.97,
-          "fcf_yield_pct": 5.52,
+          "trailing_pe": 13.28,
+          "ev_to_ebitda": 8.91,
+          "fcf_yield_pct": 5.56,
           "debt_to_equity": 32.17,
           "current_ratio": 5.39,
           "free_cash_flow": 706486656.0,
-          "market_cap": 12791645184.0
+          "market_cap": 12712693760.0
         },
         "component_scores": {
           "fundamentals_30": 7.8,
-          "valuation_25": 21.0,
+          "valuation_25": 21.2,
           "selloff_20": 15.2,
           "financial_strength_15": 15.0,
           "catalysts_10": null
         },
-        "quant_score_90": 59.0,
+        "quant_score_90": 59.2,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -6001,26 +6001,26 @@
           "source": "Yahoo Finance quarterly statements accessed through yfinance; verify against SEC filings."
         },
         "sector_valuation": {
-          "status": "near_median",
+          "status": "more_expensive",
           "reason": "Current valuation compared with the enriched selloff candidates in the same sector",
-          "cheapness_percentile": 37.5,
+          "cheapness_percentile": 31.9,
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 13.8,
-              "sector_median": 14.19,
-              "cheapness_percentile": 58.3,
+              "value": 13.28,
+              "sector_median": 12.63,
+              "cheapness_percentile": 41.7,
               "peer_count": 6
             },
             "ev_to_ebitda": {
-              "value": 8.97,
-              "sector_median": 8.44,
+              "value": 8.91,
+              "sector_median": 8.37,
               "cheapness_percentile": 41.7,
               "peer_count": 6
             },
             "fcf_yield_pct": {
-              "value": 5.52,
-              "sector_median": 10.44,
+              "value": 5.56,
+              "sector_median": 10.42,
               "cheapness_percentile": 12.5,
               "peer_count": 4
             }
@@ -6040,158 +6040,12 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
               "status": "clear",
               "reason": "Share-count change was -7.6% year over year"
-            },
-            {
-              "id": "leverage",
-              "status": "clear",
-              "reason": "Available debt measures remained below warning thresholds"
-            },
-            {
-              "id": "cash_flow_quality",
-              "status": "clear",
-              "reason": "Latest-quarter free cash flow was positive"
-            },
-            {
-              "id": "profitability_trend",
-              "status": "unavailable",
-              "reason": "Revenue and operating-margin trends are unavailable"
-            },
-            {
-              "id": "quarterly_coverage",
-              "status": "caution",
-              "reason": "Only 6 of 9 quarterly trend fields were available"
-            },
-            {
-              "id": "sec_verification",
-              "status": "unavailable",
-              "reason": "SEC XBRL verification is unavailable or was not attempted"
-            }
-          ],
-          "affects_ranking": false
-        }
-      }
-    },
-    {
-      "ticker": "LVS",
-      "sector": "Consumer Discretionary",
-      "industry": "Casinos & Gaming",
-      "cik": 1300514,
-      "price": 35.58,
-      "drawdown_pct": -45.4,
-      "ma50": 37.84,
-      "average_dollar_volume_20d": 268434865.23,
-      "price_score": 74.2,
-      "price_date": "2026-12-21",
-      "price_signals": {
-        "status": "still_falling",
-        "return_5d_pct": -5.25,
-        "return_20d_pct": -8.42,
-        "versus_ma20_pct": -4.48,
-        "above_20d_low_pct": 3.91,
-        "return_63d_pct": -9.64,
-        "sector_return_63d_pct": 3.97,
-        "sector_relative_63d_pp": -13.61,
-        "sector_sample_size": 48
-      },
-      "research": {
-        "metrics": {
-          "revenue_growth_pct": -3.5,
-          "earnings_growth_pct": -22.0,
-          "profit_margin_pct": 11.85,
-          "return_on_equity_pct": 207.08,
-          "trailing_pe": 14.58,
-          "ev_to_ebitda": 7.9,
-          "fcf_yield_pct": 9.86,
-          "debt_to_equity": null,
-          "current_ratio": 0.83,
-          "free_cash_flow": 2107374976.0,
-          "market_cap": 21370007552.0
-        },
-        "component_scores": {
-          "fundamentals_30": 8.6,
-          "valuation_25": 24.1,
-          "selloff_20": 14.8,
-          "financial_strength_15": 5.4,
-          "catalysts_10": null
-        },
-        "quant_score_90": 52.9,
-        "data_fields_available": 9,
-        "data_fields_required": 7,
-        "eligible": true,
-        "catalyst_status": "Manual research required; no automated catalyst points awarded.",
-        "company_website": "https://www.sands.com",
-        "next_earnings_date": "2027-01-27",
-        "quarterly_trends": {
-          "metrics": {
-            "latest_period": "2026-09-30",
-            "year_ago_period": "2025-09-30",
-            "revenue_yoy_pct": null,
-            "operating_margin_pct": null,
-            "operating_margin_change_pp": null,
-            "net_income_latest": 304000000.0,
-            "net_income_year_ago": 419000000.0,
-            "free_cash_flow_latest": 587000000.0,
-            "free_cash_flow_yoy_pct": -33.75,
-            "debt_yoy_pct": -2.08,
-            "shares_yoy_pct": -4.42
-          },
-          "fields_available": 6,
-          "value_trap_flags": [],
-          "status": "available",
-          "source": "Yahoo Finance quarterly statements accessed through yfinance; verify against SEC filings."
-        },
-        "sector_valuation": {
-          "status": "near_median",
-          "reason": "Current valuation compared with the enriched selloff candidates in the same sector",
-          "cheapness_percentile": 45.8,
-          "metrics_available": 3,
-          "comparisons": {
-            "trailing_pe": {
-              "value": 14.58,
-              "sector_median": 14.19,
-              "cheapness_percentile": 41.7,
-              "peer_count": 6
-            },
-            "ev_to_ebitda": {
-              "value": 7.9,
-              "sector_median": 8.44,
-              "cheapness_percentile": 58.3,
-              "peer_count": 6
-            },
-            "fcf_yield_pct": {
-              "value": 9.86,
-              "sector_median": 10.44,
-              "cheapness_percentile": 37.5,
-              "peer_count": 4
-            }
-          },
-          "history_status": "unavailable",
-          "history_reason": "No trustworthy point-in-time historical valuation source is configured"
-        },
-        "risk_gates": {
-          "status": "caution",
-          "counts": {
-            "clear": 4,
-            "caution": 1,
-            "high_risk": 0,
-            "unavailable": 2
-          },
-          "gates": [
-            {
-              "id": "filing_freshness",
-              "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
-            },
-            {
-              "id": "dilution",
-              "status": "clear",
-              "reason": "Share-count change was -4.4% year over year"
             },
             {
               "id": "leverage",
@@ -6251,22 +6105,22 @@
           "earnings_growth_pct": 91.2,
           "profit_margin_pct": 16.0,
           "return_on_equity_pct": 46.57,
-          "trailing_pe": 36.95,
-          "ev_to_ebitda": 23.45,
-          "fcf_yield_pct": 3.94,
+          "trailing_pe": 33.96,
+          "ev_to_ebitda": 21.84,
+          "fcf_yield_pct": 4.23,
           "debt_to_equity": 61.01,
           "current_ratio": 1.39,
           "free_cash_flow": 2962249984.0,
-          "market_cap": 75117584384.0
+          "market_cap": 69969330176.0
         },
         "component_scores": {
           "fundamentals_30": 29.0,
-          "valuation_25": 6.5,
+          "valuation_25": 8.4,
           "selloff_20": 14.7,
           "financial_strength_15": 12.3,
           "catalysts_10": null
         },
-        "quant_score_90": 62.5,
+        "quant_score_90": 64.4,
         "data_fields_available": 10,
         "data_fields_required": 7,
         "eligible": true,
@@ -6313,12 +6167,158 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 83 days ago"
+              "reason": "Latest quarterly period ended 84 days ago"
             },
             {
               "id": "dilution",
               "status": "clear",
               "reason": "Share-count change was 0.7% year over year"
+            },
+            {
+              "id": "leverage",
+              "status": "clear",
+              "reason": "Available debt measures remained below warning thresholds"
+            },
+            {
+              "id": "cash_flow_quality",
+              "status": "clear",
+              "reason": "Latest-quarter free cash flow was positive"
+            },
+            {
+              "id": "profitability_trend",
+              "status": "unavailable",
+              "reason": "Revenue and operating-margin trends are unavailable"
+            },
+            {
+              "id": "quarterly_coverage",
+              "status": "caution",
+              "reason": "Only 6 of 9 quarterly trend fields were available"
+            },
+            {
+              "id": "sec_verification",
+              "status": "unavailable",
+              "reason": "SEC XBRL verification is unavailable or was not attempted"
+            }
+          ],
+          "affects_ranking": false
+        }
+      }
+    },
+    {
+      "ticker": "LVS",
+      "sector": "Consumer Discretionary",
+      "industry": "Casinos & Gaming",
+      "cik": 1300514,
+      "price": 35.58,
+      "drawdown_pct": -45.0,
+      "ma50": 37.84,
+      "average_dollar_volume_20d": 268434865.23,
+      "price_score": 73.4,
+      "price_date": "2026-12-21",
+      "price_signals": {
+        "status": "still_falling",
+        "return_5d_pct": -5.25,
+        "return_20d_pct": -8.42,
+        "versus_ma20_pct": -4.48,
+        "above_20d_low_pct": 3.91,
+        "return_63d_pct": -9.64,
+        "sector_return_63d_pct": 3.97,
+        "sector_relative_63d_pp": -13.61,
+        "sector_sample_size": 48
+      },
+      "research": {
+        "metrics": {
+          "revenue_growth_pct": -3.5,
+          "earnings_growth_pct": -22.0,
+          "profit_margin_pct": 11.85,
+          "return_on_equity_pct": 207.08,
+          "trailing_pe": 14.34,
+          "ev_to_ebitda": 7.82,
+          "fcf_yield_pct": 10.03,
+          "debt_to_equity": null,
+          "current_ratio": 0.83,
+          "free_cash_flow": 2107374976.0,
+          "market_cap": 21015642112.0
+        },
+        "component_scores": {
+          "fundamentals_30": 8.6,
+          "valuation_25": 24.2,
+          "selloff_20": 14.7,
+          "financial_strength_15": 5.4,
+          "catalysts_10": null
+        },
+        "quant_score_90": 52.8,
+        "data_fields_available": 9,
+        "data_fields_required": 7,
+        "eligible": true,
+        "catalyst_status": "Manual research required; no automated catalyst points awarded.",
+        "company_website": "https://www.sands.com",
+        "next_earnings_date": "2027-01-27",
+        "quarterly_trends": {
+          "metrics": {
+            "latest_period": "2026-09-30",
+            "year_ago_period": "2025-09-30",
+            "revenue_yoy_pct": null,
+            "operating_margin_pct": null,
+            "operating_margin_change_pp": null,
+            "net_income_latest": 304000000.0,
+            "net_income_year_ago": 419000000.0,
+            "free_cash_flow_latest": 587000000.0,
+            "free_cash_flow_yoy_pct": -33.75,
+            "debt_yoy_pct": -2.08,
+            "shares_yoy_pct": -4.42
+          },
+          "fields_available": 6,
+          "value_trap_flags": [],
+          "status": "available",
+          "source": "Yahoo Finance quarterly statements accessed through yfinance; verify against SEC filings."
+        },
+        "sector_valuation": {
+          "status": "near_median",
+          "reason": "Current valuation compared with the enriched selloff candidates in the same sector",
+          "cheapness_percentile": 40.3,
+          "metrics_available": 3,
+          "comparisons": {
+            "trailing_pe": {
+              "value": 14.34,
+              "sector_median": 12.63,
+              "cheapness_percentile": 25.0,
+              "peer_count": 6
+            },
+            "ev_to_ebitda": {
+              "value": 7.82,
+              "sector_median": 8.37,
+              "cheapness_percentile": 58.3,
+              "peer_count": 6
+            },
+            "fcf_yield_pct": {
+              "value": 10.03,
+              "sector_median": 10.42,
+              "cheapness_percentile": 37.5,
+              "peer_count": 4
+            }
+          },
+          "history_status": "unavailable",
+          "history_reason": "No trustworthy point-in-time historical valuation source is configured"
+        },
+        "risk_gates": {
+          "status": "caution",
+          "counts": {
+            "clear": 4,
+            "caution": 1,
+            "high_risk": 0,
+            "unavailable": 2
+          },
+          "gates": [
+            {
+              "id": "filing_freshness",
+              "status": "clear",
+              "reason": "Latest quarterly period ended 84 days ago"
+            },
+            {
+              "id": "dilution",
+              "status": "clear",
+              "reason": "Share-count change was -4.4% year over year"
             },
             {
               "id": "leverage",
@@ -6473,7 +6473,7 @@
       "price": 174.9,
       "drawdown_pct": -44.7,
       "ma50": 177.64,
-      "average_dollar_volume_20d": 4304766536.96,
+      "average_dollar_volume_20d": 4305926123.92,
       "price_score": 68.6,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -6496,7 +6496,7 @@
       "price": 75.05,
       "drawdown_pct": -39.8,
       "ma50": 80.52,
-      "average_dollar_volume_20d": 1351053422.0,
+      "average_dollar_volume_20d": 1351320224.76,
       "price_score": 66.5,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -6542,7 +6542,7 @@
       "price": 355.68,
       "drawdown_pct": -39.5,
       "ma50": 380.87,
-      "average_dollar_volume_20d": 3272746458.37,
+      "average_dollar_volume_20d": 3273132371.16,
       "price_score": 65.8,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -6588,7 +6588,7 @@
       "price": 51.53,
       "drawdown_pct": -35.4,
       "ma50": 58.09,
-      "average_dollar_volume_20d": 746138526.93,
+      "average_dollar_volume_20d": 746186192.18,
       "price_score": 64.4,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -6634,7 +6634,7 @@
       "price": 440.11,
       "drawdown_pct": -39.0,
       "ma50": 465.33,
-      "average_dollar_volume_20d": 644189393.55,
+      "average_dollar_volume_20d": 646130278.59,
       "price_score": 63.9,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -6680,7 +6680,7 @@
       "price": 63.07,
       "drawdown_pct": -41.5,
       "ma50": 62.75,
-      "average_dollar_volume_20d": 2553093235.98,
+      "average_dollar_volume_20d": 2553328487.08,
       "price_score": 62.2,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -6703,7 +6703,7 @@
       "price": 37.8,
       "drawdown_pct": -41.4,
       "ma50": 36.43,
-      "average_dollar_volume_20d": 185205808.85,
+      "average_dollar_volume_20d": 185245498.85,
       "price_score": 62.1,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -6910,7 +6910,7 @@
       "price": 210.72,
       "drawdown_pct": -39.1,
       "ma50": 200.17,
-      "average_dollar_volume_20d": 2957920474.91,
+      "average_dollar_volume_20d": 2958231286.91,
       "price_score": 58.6,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -7071,7 +7071,7 @@
       "price": 8.44,
       "drawdown_pct": -37.7,
       "ma50": 7.39,
-      "average_dollar_volume_20d": 162625635.88,
+      "average_dollar_volume_20d": 162630277.88,
       "price_score": 56.5,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -7209,7 +7209,7 @@
       "price": 60.42,
       "drawdown_pct": -31.0,
       "ma50": 66.11,
-      "average_dollar_volume_20d": 1409423623.2,
+      "average_dollar_volume_20d": 1409510930.1,
       "price_score": 55.1,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -7455,29 +7455,6 @@
       }
     },
     {
-      "ticker": "WYNN",
-      "sector": "Consumer Discretionary",
-      "industry": "Casinos & Gaming",
-      "cik": 1174922,
-      "price": 81.34,
-      "drawdown_pct": -34.8,
-      "ma50": 80.47,
-      "average_dollar_volume_20d": 136074370.25,
-      "price_score": 52.2,
-      "price_date": "2026-12-21",
-      "price_signals": {
-        "status": "mixed",
-        "return_5d_pct": -2.56,
-        "return_20d_pct": 1.17,
-        "versus_ma20_pct": -2.66,
-        "above_20d_low_pct": 2.43,
-        "return_63d_pct": -1.13,
-        "sector_return_63d_pct": 3.97,
-        "sector_relative_63d_pp": -5.1,
-        "sector_sample_size": 48
-      }
-    },
-    {
       "ticker": "MGM",
       "sector": "Consumer Discretionary",
       "industry": "Casinos & Gaming",
@@ -7501,6 +7478,29 @@
       }
     },
     {
+      "ticker": "WYNN",
+      "sector": "Consumer Discretionary",
+      "industry": "Casinos & Gaming",
+      "cik": 1174922,
+      "price": 81.34,
+      "drawdown_pct": -34.3,
+      "ma50": 80.47,
+      "average_dollar_volume_20d": 136074370.25,
+      "price_score": 51.4,
+      "price_date": "2026-12-21",
+      "price_signals": {
+        "status": "mixed",
+        "return_5d_pct": -2.56,
+        "return_20d_pct": 1.17,
+        "versus_ma20_pct": -2.66,
+        "above_20d_low_pct": 2.43,
+        "return_63d_pct": -1.13,
+        "sector_return_63d_pct": 3.97,
+        "sector_relative_63d_pp": -5.1,
+        "sector_sample_size": 48
+      }
+    },
+    {
       "ticker": "XYL",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
@@ -7508,7 +7508,7 @@
       "price": 96.11,
       "drawdown_pct": -33.2,
       "ma50": 97.68,
-      "average_dollar_volume_20d": 242697715.38,
+      "average_dollar_volume_20d": 242771720.08,
       "price_score": 51.4,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -7554,7 +7554,7 @@
       "price": 800.0,
       "drawdown_pct": -34.1,
       "ma50": 787.26,
-      "average_dollar_volume_20d": 30255280080.54,
+      "average_dollar_volume_20d": 30313096080.54,
       "price_score": 51.1,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -7623,7 +7623,7 @@
       "price": 57.99,
       "drawdown_pct": -31.2,
       "ma50": 60.18,
-      "average_dollar_volume_20d": 233442467.53,
+      "average_dollar_volume_20d": 233481320.83,
       "price_score": 50.5,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -7669,7 +7669,7 @@
       "price": 30.06,
       "drawdown_pct": -29.1,
       "ma50": 32.02,
-      "average_dollar_volume_20d": 338982713.79,
+      "average_dollar_volume_20d": 339635466.68,
       "price_score": 49.7,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -7738,7 +7738,7 @@
       "price": 15.79,
       "drawdown_pct": -32.6,
       "ma50": 13.7,
-      "average_dollar_volume_20d": 844227439.34,
+      "average_dollar_volume_20d": 844237071.24,
       "price_score": 49.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -7761,7 +7761,7 @@
       "price": 79.11,
       "drawdown_pct": -27.5,
       "ma50": 85.6,
-      "average_dollar_volume_20d": 923869000.68,
+      "average_dollar_volume_20d": 924059655.78,
       "price_score": 48.8,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -7774,52 +7774,6 @@
         "sector_return_63d_pct": 8.07,
         "sector_relative_63d_pp": -16.59,
         "sector_sample_size": 59
-      }
-    },
-    {
-      "ticker": "TRMB",
-      "sector": "Information Technology",
-      "industry": "Application Software",
-      "cik": 864749,
-      "price": 56.29,
-      "drawdown_pct": -31.3,
-      "ma50": 57.23,
-      "average_dollar_volume_20d": 168459607.84,
-      "price_score": 48.6,
-      "price_date": "2026-12-21",
-      "price_signals": {
-        "status": "stabilizing",
-        "return_5d_pct": 5.61,
-        "return_20d_pct": 11.2,
-        "versus_ma20_pct": 2.96,
-        "above_20d_low_pct": 9.09,
-        "return_63d_pct": -5.08,
-        "sector_return_63d_pct": -5.04,
-        "sector_relative_63d_pp": -0.04,
-        "sector_sample_size": 76
-      }
-    },
-    {
-      "ticker": "APP",
-      "sector": "Communication Services",
-      "industry": "Advertising",
-      "cik": 1751008,
-      "price": 496.16,
-      "drawdown_pct": -32.4,
-      "ma50": 357.36,
-      "average_dollar_volume_20d": 2450733436.7,
-      "price_score": 48.5,
-      "price_date": "2026-12-21",
-      "price_signals": {
-        "status": "stabilizing",
-        "return_5d_pct": 14.87,
-        "return_20d_pct": 42.46,
-        "versus_ma20_pct": 17.05,
-        "above_20d_low_pct": 32.69,
-        "return_63d_pct": 50.93,
-        "sector_return_63d_pct": 5.75,
-        "sector_relative_63d_pp": 45.19,
-        "sector_sample_size": 22
       }
     },
     {
@@ -7892,6 +7846,29 @@
       }
     },
     {
+      "ticker": "TRMB",
+      "sector": "Information Technology",
+      "industry": "Application Software",
+      "cik": 864749,
+      "price": 56.29,
+      "drawdown_pct": -31.0,
+      "ma50": 57.23,
+      "average_dollar_volume_20d": 168459607.84,
+      "price_score": 48.1,
+      "price_date": "2026-12-21",
+      "price_signals": {
+        "status": "stabilizing",
+        "return_5d_pct": 5.61,
+        "return_20d_pct": 11.2,
+        "versus_ma20_pct": 2.96,
+        "above_20d_low_pct": 9.09,
+        "return_63d_pct": -5.08,
+        "sector_return_63d_pct": -5.04,
+        "sector_relative_63d_pp": -0.04,
+        "sector_sample_size": 76
+      }
+    },
+    {
       "ticker": "WDAY",
       "sector": "Information Technology",
       "industry": "Application Software",
@@ -7915,6 +7892,29 @@
       }
     },
     {
+      "ticker": "APP",
+      "sector": "Communication Services",
+      "industry": "Advertising",
+      "cik": 1751008,
+      "price": 496.16,
+      "drawdown_pct": -31.9,
+      "ma50": 357.36,
+      "average_dollar_volume_20d": 2450733436.7,
+      "price_score": 47.8,
+      "price_date": "2026-12-21",
+      "price_signals": {
+        "status": "stabilizing",
+        "return_5d_pct": 14.87,
+        "return_20d_pct": 42.46,
+        "versus_ma20_pct": 17.05,
+        "above_20d_low_pct": 32.69,
+        "return_63d_pct": 50.93,
+        "sector_return_63d_pct": 5.75,
+        "sector_relative_63d_pp": 45.19,
+        "sector_sample_size": 22
+      }
+    },
+    {
       "ticker": "BKNG",
       "sector": "Consumer Discretionary",
       "industry": "Hotels, Resorts & Cruise Lines",
@@ -7922,7 +7922,7 @@
       "price": 151.25,
       "drawdown_pct": -30.5,
       "ma50": 154.22,
-      "average_dollar_volume_20d": 1066448444.67,
+      "average_dollar_volume_20d": 1071269538.42,
       "price_score": 47.6,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -7991,7 +7991,7 @@
       "price": 362.5,
       "drawdown_pct": -25.0,
       "ma50": 400.37,
-      "average_dollar_volume_20d": 1039511078.22,
+      "average_dollar_volume_20d": 1050367953.22,
       "price_score": 47.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -8198,7 +8198,7 @@
       "price": 128.23,
       "drawdown_pct": -22.9,
       "ma50": 144.45,
-      "average_dollar_volume_20d": 366211396.26,
+      "average_dollar_volume_20d": 368002128.15,
       "price_score": 45.5,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -8244,7 +8244,7 @@
       "price": 822.17,
       "drawdown_pct": -30.0,
       "ma50": 813.49,
-      "average_dollar_volume_20d": 2721252111.16,
+      "average_dollar_volume_20d": 2730353532.87,
       "price_score": 45.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -8290,7 +8290,7 @@
       "price": 358.04,
       "drawdown_pct": -26.1,
       "ma50": 380.47,
-      "average_dollar_volume_20d": 5307941004.74,
+      "average_dollar_volume_20d": 5311938521.44,
       "price_score": 45.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -8313,7 +8313,7 @@
       "price": 285.87,
       "drawdown_pct": -28.2,
       "ma50": 293.02,
-      "average_dollar_volume_20d": 6982201686.58,
+      "average_dollar_volume_20d": 6983024992.16,
       "price_score": 44.8,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -8428,7 +8428,7 @@
       "price": 46.9,
       "drawdown_pct": -26.8,
       "ma50": 48.83,
-      "average_dollar_volume_20d": 2210162077.72,
+      "average_dollar_volume_20d": 2210242511.22,
       "price_score": 44.1,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -8451,7 +8451,7 @@
       "price": 290.16,
       "drawdown_pct": -27.8,
       "ma50": 296.08,
-      "average_dollar_volume_20d": 10532159822.39,
+      "average_dollar_volume_20d": 10533617876.41,
       "price_score": 43.7,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -8773,7 +8773,7 @@
       "price": 429.9,
       "drawdown_pct": -27.5,
       "ma50": 430.15,
-      "average_dollar_volume_20d": 978584962.16,
+      "average_dollar_volume_20d": 978982619.65,
       "price_score": 41.3,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -8980,7 +8980,7 @@
       "price": 115.61,
       "drawdown_pct": -26.4,
       "ma50": 116.27,
-      "average_dollar_volume_20d": 546047714.82,
+      "average_dollar_volume_20d": 546143093.07,
       "price_score": 40.1,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -9003,7 +9003,7 @@
       "price": 12.5,
       "drawdown_pct": -26.7,
       "ma50": 11.88,
-      "average_dollar_volume_20d": 701194713.24,
+      "average_dollar_volume_20d": 701205338.24,
       "price_score": 40.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -9095,7 +9095,7 @@
       "price": 175.56,
       "drawdown_pct": -25.9,
       "ma50": 175.67,
-      "average_dollar_volume_20d": 759615291.04,
+      "average_dollar_volume_20d": 761345434.82,
       "price_score": 38.9,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -9233,7 +9233,7 @@
       "price": 52.62,
       "drawdown_pct": -18.8,
       "ma50": 57.65,
-      "average_dollar_volume_20d": 470645787.17,
+      "average_dollar_volume_20d": 479235738.9,
       "price_score": 36.9,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -9302,7 +9302,7 @@
       "price": 299.53,
       "drawdown_pct": -21.2,
       "ma50": 313.49,
-      "average_dollar_volume_20d": 899729188.92,
+      "average_dollar_volume_20d": 900731116.77,
       "price_score": 36.3,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -9348,7 +9348,7 @@
       "price": 348.73,
       "drawdown_pct": -19.1,
       "ma50": 376.69,
-      "average_dollar_volume_20d": 2369072411.49,
+      "average_dollar_volume_20d": 2371222332.01,
       "price_score": 36.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -9532,7 +9532,7 @@
       "price": 155.83,
       "drawdown_pct": -19.4,
       "ma50": 165.08,
-      "average_dollar_volume_20d": 297107666.02,
+      "average_dollar_volume_20d": 298277949.34,
       "price_score": 34.6,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -9624,7 +9624,7 @@
       "price": 280.73,
       "drawdown_pct": -22.9,
       "ma50": 258.23,
-      "average_dollar_volume_20d": 1061387753.71,
+      "average_dollar_volume_20d": 1062924750.52,
       "price_score": 34.3,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -9670,7 +9670,7 @@
       "price": 458.76,
       "drawdown_pct": -17.3,
       "ma50": 499.73,
-      "average_dollar_volume_20d": 13427365810.43,
+      "average_dollar_volume_20d": 13428613637.65,
       "price_score": 34.1,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -9693,7 +9693,7 @@
       "price": 55.75,
       "drawdown_pct": -17.3,
       "ma50": 60.65,
-      "average_dollar_volume_20d": 933826688.52,
+      "average_dollar_volume_20d": 936355787.27,
       "price_score": 34.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -9762,7 +9762,7 @@
       "price": 14.69,
       "drawdown_pct": -22.4,
       "ma50": 13.69,
-      "average_dollar_volume_20d": 415789183.27,
+      "average_dollar_volume_20d": 418292579.55,
       "price_score": 33.5,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -9785,7 +9785,7 @@
       "price": 504.94,
       "drawdown_pct": -22.2,
       "ma50": 491.97,
-      "average_dollar_volume_20d": 13327600180.96,
+      "average_dollar_volume_20d": 13328801938.17,
       "price_score": 33.4,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -9992,7 +9992,7 @@
       "price": 135.37,
       "drawdown_pct": -21.1,
       "ma50": 132.99,
-      "average_dollar_volume_20d": 299012556.26,
+      "average_dollar_volume_20d": 299322553.55,
       "price_score": 31.7,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -10176,7 +10176,7 @@
       "price": 209.97,
       "drawdown_pct": -18.7,
       "ma50": 214.26,
-      "average_dollar_volume_20d": 903530703.46,
+      "average_dollar_volume_20d": 904479767.87,
       "price_score": 30.1,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -10261,29 +10261,6 @@
       }
     },
     {
-      "ticker": "TSLA",
-      "sector": "Consumer Discretionary",
-      "industry": "Automobile Manufacturers",
-      "cik": 1318605,
-      "price": 391.54,
-      "drawdown_pct": -19.9,
-      "ma50": 381.78,
-      "average_dollar_volume_20d": 14021974876.48,
-      "price_score": 29.8,
-      "price_date": "2026-12-21",
-      "price_signals": {
-        "status": "stabilizing",
-        "return_5d_pct": 7.99,
-        "return_20d_pct": 13.22,
-        "versus_ma20_pct": 1.96,
-        "above_20d_low_pct": 12.55,
-        "return_63d_pct": 3.34,
-        "sector_return_63d_pct": 3.97,
-        "sector_relative_63d_pp": -0.63,
-        "sector_sample_size": 48
-      }
-    },
-    {
       "ticker": "HAS",
       "sector": "Consumer Discretionary",
       "industry": "Leisure Products",
@@ -10291,7 +10268,7 @@
       "price": 105.07,
       "drawdown_pct": -14.8,
       "ma50": 113.66,
-      "average_dollar_volume_20d": 329376479.57,
+      "average_dollar_volume_20d": 329514121.27,
       "price_score": 29.7,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -10314,7 +10291,7 @@
       "price": 26.11,
       "drawdown_pct": -14.0,
       "ma50": 28.57,
-      "average_dollar_volume_20d": 1063068780.31,
+      "average_dollar_volume_20d": 1063933674.08,
       "price_score": 29.5,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -10383,7 +10360,7 @@
       "price": 33.43,
       "drawdown_pct": -19.5,
       "ma50": 30.56,
-      "average_dollar_volume_20d": 471997072.14,
+      "average_dollar_volume_20d": 473014347.05,
       "price_score": 29.3,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -10406,7 +10383,7 @@
       "price": 63.65,
       "drawdown_pct": -19.5,
       "ma50": 60.65,
-      "average_dollar_volume_20d": 221116906.89,
+      "average_dollar_volume_20d": 221623879.15,
       "price_score": 29.3,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -10419,6 +10396,29 @@
         "sector_return_63d_pct": 6.71,
         "sector_relative_63d_pp": 10.81,
         "sector_sample_size": 30
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "sector": "Consumer Discretionary",
+      "industry": "Automobile Manufacturers",
+      "cik": 1318605,
+      "price": 391.54,
+      "drawdown_pct": -19.4,
+      "ma50": 381.78,
+      "average_dollar_volume_20d": 14023353097.31,
+      "price_score": 29.0,
+      "price_date": "2026-12-21",
+      "price_signals": {
+        "status": "stabilizing",
+        "return_5d_pct": 7.99,
+        "return_20d_pct": 13.22,
+        "versus_ma20_pct": 1.96,
+        "above_20d_low_pct": 12.55,
+        "return_63d_pct": 3.34,
+        "sector_return_63d_pct": 3.97,
+        "sector_relative_63d_pp": -0.63,
+        "sector_sample_size": 48
       }
     },
     {
@@ -10521,7 +10521,7 @@
       "price": 32.83,
       "drawdown_pct": -15.5,
       "ma50": 34.61,
-      "average_dollar_volume_20d": 331735935.82,
+      "average_dollar_volume_20d": 335565227.24,
       "price_score": 28.4,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -10613,7 +10613,7 @@
       "price": 30.92,
       "drawdown_pct": -14.8,
       "ma50": 32.82,
-      "average_dollar_volume_20d": 115657692.62,
+      "average_dollar_volume_20d": 115778435.22,
       "price_score": 28.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -10866,7 +10866,7 @@
       "price": 86.64,
       "drawdown_pct": -14.5,
       "ma50": 90.56,
-      "average_dollar_volume_20d": 605978284.19,
+      "average_dollar_volume_20d": 606304483.79,
       "price_score": 26.1,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -10935,7 +10935,7 @@
       "price": 272.35,
       "drawdown_pct": -17.2,
       "ma50": 251.32,
-      "average_dollar_volume_20d": 1358546612.85,
+      "average_dollar_volume_20d": 1372030661.65,
       "price_score": 25.7,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -10981,7 +10981,7 @@
       "price": 148.9,
       "drawdown_pct": -17.0,
       "ma50": 135.12,
-      "average_dollar_volume_20d": 643986555.65,
+      "average_dollar_volume_20d": 644062494.64,
       "price_score": 25.5,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -11119,7 +11119,7 @@
       "price": 399.79,
       "drawdown_pct": -16.5,
       "ma50": 334.94,
-      "average_dollar_volume_20d": 12491479333.83,
+      "average_dollar_volume_20d": 12492756662.91,
       "price_score": 24.8,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -11280,7 +11280,7 @@
       "price": 71.22,
       "drawdown_pct": -16.3,
       "ma50": 66.3,
-      "average_dollar_volume_20d": 317543011.17,
+      "average_dollar_volume_20d": 317591440.77,
       "price_score": 24.4,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -11349,7 +11349,7 @@
       "price": 23.57,
       "drawdown_pct": -16.1,
       "ma50": 22.36,
-      "average_dollar_volume_20d": 1110933285.65,
+      "average_dollar_volume_20d": 1111176174.5,
       "price_score": 24.2,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -11372,7 +11372,7 @@
       "price": 26.23,
       "drawdown_pct": -15.9,
       "ma50": 24.33,
-      "average_dollar_volume_20d": 846268003.95,
+      "average_dollar_volume_20d": 848534275.91,
       "price_score": 23.9,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -12223,7 +12223,7 @@
       "price": 80.29,
       "drawdown_pct": -13.0,
       "ma50": 81.13,
-      "average_dollar_volume_20d": 549900457.18,
+      "average_dollar_volume_20d": 550204354.83,
       "price_score": 20.6,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -12269,7 +12269,7 @@
       "price": 68.18,
       "drawdown_pct": -11.2,
       "ma50": 70.79,
-      "average_dollar_volume_20d": 319330343.96,
+      "average_dollar_volume_20d": 321461650.77,
       "price_score": 20.5,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -12400,29 +12400,6 @@
       }
     },
     {
-      "ticker": "TYL",
-      "sector": "Information Technology",
-      "industry": "Application Software",
-      "cik": 860731,
-      "price": 404.27,
-      "drawdown_pct": -13.1,
-      "ma50": 401.64,
-      "average_dollar_volume_20d": 282486225.13,
-      "price_score": 19.6,
-      "price_date": "2026-12-21",
-      "price_signals": {
-        "status": "mixed",
-        "return_5d_pct": -1.68,
-        "return_20d_pct": -0.04,
-        "versus_ma20_pct": -2.36,
-        "above_20d_low_pct": 1.5,
-        "return_63d_pct": 22.12,
-        "sector_return_63d_pct": -5.04,
-        "sector_relative_63d_pp": 27.16,
-        "sector_sample_size": 76
-      }
-    },
-    {
       "ticker": "NI",
       "sector": "Utilities",
       "industry": "Multi-Utilities",
@@ -12522,7 +12499,7 @@
       "price": 103.65,
       "drawdown_pct": -10.6,
       "ma50": 106.81,
-      "average_dollar_volume_20d": 412796393.55,
+      "average_dollar_volume_20d": 412891233.31,
       "price_score": 18.9,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -12545,7 +12522,7 @@
       "price": 137.17,
       "drawdown_pct": -12.6,
       "ma50": 116.25,
-      "average_dollar_volume_20d": 340887320.26,
+      "average_dollar_volume_20d": 340957276.96,
       "price_score": 18.9,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -12561,26 +12538,26 @@
       }
     },
     {
-      "ticker": "DPZ",
-      "sector": "Consumer Discretionary",
-      "industry": "Restaurants",
-      "cik": 1286681,
-      "price": 365.79,
+      "ticker": "TYL",
+      "sector": "Information Technology",
+      "industry": "Application Software",
+      "cik": 860731,
+      "price": 404.27,
       "drawdown_pct": -12.5,
-      "ma50": 337.02,
-      "average_dollar_volume_20d": 225125346.73,
+      "ma50": 401.64,
+      "average_dollar_volume_20d": 282486225.13,
       "price_score": 18.8,
       "price_date": "2026-12-21",
       "price_signals": {
-        "status": "stabilizing",
-        "return_5d_pct": 0.46,
-        "return_20d_pct": 5.5,
-        "versus_ma20_pct": 1.83,
-        "above_20d_low_pct": 5.11,
-        "return_63d_pct": 23.78,
-        "sector_return_63d_pct": 3.97,
-        "sector_relative_63d_pp": 19.81,
-        "sector_sample_size": 48
+        "status": "mixed",
+        "return_5d_pct": -1.68,
+        "return_20d_pct": -0.04,
+        "versus_ma20_pct": -2.36,
+        "above_20d_low_pct": 1.5,
+        "return_63d_pct": 22.12,
+        "sector_return_63d_pct": -5.04,
+        "sector_relative_63d_pp": 27.16,
+        "sector_sample_size": 76
       }
     },
     {
@@ -12650,6 +12627,29 @@
         "sector_return_63d_pct": -1.96,
         "sector_relative_63d_pp": 7.92,
         "sector_sample_size": 77
+      }
+    },
+    {
+      "ticker": "DPZ",
+      "sector": "Consumer Discretionary",
+      "industry": "Restaurants",
+      "cik": 1286681,
+      "price": 365.79,
+      "drawdown_pct": -12.2,
+      "ma50": 337.02,
+      "average_dollar_volume_20d": 225125346.73,
+      "price_score": 18.3,
+      "price_date": "2026-12-21",
+      "price_signals": {
+        "status": "stabilizing",
+        "return_5d_pct": 0.46,
+        "return_20d_pct": 5.5,
+        "versus_ma20_pct": 1.83,
+        "above_20d_low_pct": 5.11,
+        "return_63d_pct": 23.78,
+        "sector_return_63d_pct": 3.97,
+        "sector_relative_63d_pp": 19.81,
+        "sector_sample_size": 48
       }
     },
     {
@@ -12913,7 +12913,7 @@
       "price": 241.25,
       "drawdown_pct": -11.6,
       "ma50": 239.47,
-      "average_dollar_volume_20d": 265304324.72,
+      "average_dollar_volume_20d": 265592618.47,
       "price_score": 17.4,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -12936,7 +12936,7 @@
       "price": 472.57,
       "drawdown_pct": -11.6,
       "ma50": 448.52,
-      "average_dollar_volume_20d": 967767436.38,
+      "average_dollar_volume_20d": 968046252.68,
       "price_score": 17.4,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -13005,7 +13005,7 @@
       "price": 946.02,
       "drawdown_pct": -11.5,
       "ma50": 931.38,
-      "average_dollar_volume_20d": 585563537.9,
+      "average_dollar_volume_20d": 591135595.81,
       "price_score": 17.3,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -13327,7 +13327,7 @@
       "price": 229.6,
       "drawdown_pct": -10.7,
       "ma50": 221.91,
-      "average_dollar_volume_20d": 644725809.69,
+      "average_dollar_volume_20d": 645118425.7,
       "price_score": 16.1,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -13603,7 +13603,7 @@
       "price": 138.99,
       "drawdown_pct": -9.7,
       "ma50": 134.79,
-      "average_dollar_volume_20d": 415961852.61,
+      "average_dollar_volume_20d": 417233611.16,
       "price_score": 14.6,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -13948,7 +13948,7 @@
       "price": 1532.54,
       "drawdown_pct": -9.0,
       "ma50": 1302.11,
-      "average_dollar_volume_20d": 1196808591.06,
+      "average_dollar_volume_20d": 1201597778.68,
       "price_score": 13.6,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -13994,7 +13994,7 @@
       "price": 351.77,
       "drawdown_pct": -7.3,
       "ma50": 360.87,
-      "average_dollar_volume_20d": 987720937.55,
+      "average_dollar_volume_20d": 989479787.5,
       "price_score": 13.5,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -14063,7 +14063,7 @@
       "price": 300.49,
       "drawdown_pct": -8.2,
       "ma50": 303.01,
-      "average_dollar_volume_20d": 128386559.21,
+      "average_dollar_volume_20d": 129238448.33,
       "price_score": 13.1,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -14086,7 +14086,7 @@
       "price": 245.66,
       "drawdown_pct": -8.7,
       "ma50": 229.82,
-      "average_dollar_volume_20d": 2598357703.28,
+      "average_dollar_volume_20d": 2598507555.89,
       "price_score": 13.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -14132,7 +14132,7 @@
       "price": 205.41,
       "drawdown_pct": -8.6,
       "ma50": 196.97,
-      "average_dollar_volume_20d": 837553933.77,
+      "average_dollar_volume_20d": 837673071.58,
       "price_score": 12.8,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -14316,7 +14316,7 @@
       "price": 256.12,
       "drawdown_pct": -8.2,
       "ma50": 239.05,
-      "average_dollar_volume_20d": 3347680622.39,
+      "average_dollar_volume_20d": 3347888079.58,
       "price_score": 12.2,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -14477,7 +14477,7 @@
       "price": 92.78,
       "drawdown_pct": -6.2,
       "ma50": 94.5,
-      "average_dollar_volume_20d": 1960136087.16,
+      "average_dollar_volume_20d": 1969175642.44,
       "price_score": 11.1,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -14500,7 +14500,7 @@
       "price": 224.52,
       "drawdown_pct": -6.1,
       "ma50": 228.14,
-      "average_dollar_volume_20d": 631807572.33,
+      "average_dollar_volume_20d": 632283554.74,
       "price_score": 10.8,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -14615,7 +14615,7 @@
       "price": 722.49,
       "drawdown_pct": -7.0,
       "ma50": 649.34,
-      "average_dollar_volume_20d": 10004985166.98,
+      "average_dollar_volume_20d": 10005682369.82,
       "price_score": 10.5,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -14638,7 +14638,7 @@
       "price": 350.07,
       "drawdown_pct": -6.9,
       "ma50": 336.64,
-      "average_dollar_volume_20d": 313911553.34,
+      "average_dollar_volume_20d": 316708612.7,
       "price_score": 10.4,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -14730,7 +14730,7 @@
       "price": 31.09,
       "drawdown_pct": -6.6,
       "ma50": 28.51,
-      "average_dollar_volume_20d": 572802385.94,
+      "average_dollar_volume_20d": 572821039.94,
       "price_score": 9.9,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -15259,7 +15259,7 @@
       "price": 342.01,
       "drawdown_pct": -4.6,
       "ma50": 345.48,
-      "average_dollar_volume_20d": 16258987212.09,
+      "average_dollar_volume_20d": 16265596555.53,
       "price_score": 7.9,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -15305,7 +15305,7 @@
       "price": 637.0,
       "drawdown_pct": -5.2,
       "ma50": 628.31,
-      "average_dollar_volume_20d": 338113530.8,
+      "average_dollar_volume_20d": 339129545.8,
       "price_score": 7.9,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -15328,7 +15328,7 @@
       "price": 242.61,
       "drawdown_pct": -5.1,
       "ma50": 243.42,
-      "average_dollar_volume_20d": 349970241.08,
+      "average_dollar_volume_20d": 350423921.78,
       "price_score": 7.9,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -15397,7 +15397,7 @@
       "price": 269.62,
       "drawdown_pct": -5.1,
       "ma50": 256.74,
-      "average_dollar_volume_20d": 11227594392.74,
+      "average_dollar_volume_20d": 11236125169.38,
       "price_score": 7.6,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -15420,7 +15420,7 @@
       "price": 87.78,
       "drawdown_pct": -5.0,
       "ma50": 86.44,
-      "average_dollar_volume_20d": 95178978.2,
+      "average_dollar_volume_20d": 95836889.29,
       "price_score": 7.6,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -15558,7 +15558,7 @@
       "price": 207.55,
       "drawdown_pct": -4.8,
       "ma50": 203.54,
-      "average_dollar_volume_20d": 526753444.2,
+      "average_dollar_volume_20d": 529240930.99,
       "price_score": 7.2,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -15604,7 +15604,7 @@
       "price": 235.42,
       "drawdown_pct": -4.4,
       "ma50": 236.27,
-      "average_dollar_volume_20d": 487029798.22,
+      "average_dollar_volume_20d": 488568267.9,
       "price_score": 7.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -15742,7 +15742,7 @@
       "price": 66.19,
       "drawdown_pct": -4.5,
       "ma50": 63.99,
-      "average_dollar_volume_20d": 362071655.41,
+      "average_dollar_volume_20d": 362195099.77,
       "price_score": 6.8,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -15855,10 +15855,10 @@
       "industry": "Unknown",
       "cik": null,
       "price": 177.41,
-      "drawdown_pct": -4.3,
+      "drawdown_pct": -4.2,
       "ma50": 152.87,
       "average_dollar_volume_20d": 165114260.33,
-      "price_score": 6.4,
+      "price_score": 6.3,
       "price_date": "2026-12-21",
       "price_signals": {
         "status": "stabilizing",
@@ -15926,7 +15926,7 @@
       "price": 1059.04,
       "drawdown_pct": -4.1,
       "ma50": 1042.09,
-      "average_dollar_volume_20d": 774418713.19,
+      "average_dollar_volume_20d": 776261442.86,
       "price_score": 6.1,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -16018,7 +16018,7 @@
       "price": 115.68,
       "drawdown_pct": -3.9,
       "ma50": 113.02,
-      "average_dollar_volume_20d": 259945222.07,
+      "average_dollar_volume_20d": 260004797.27,
       "price_score": 5.8,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -16340,7 +16340,7 @@
       "price": 1029.86,
       "drawdown_pct": -2.9,
       "ma50": 927.56,
-      "average_dollar_volume_20d": 894445096.34,
+      "average_dollar_volume_20d": 898806553.38,
       "price_score": 4.3,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -16455,7 +16455,7 @@
       "price": 313.81,
       "drawdown_pct": -2.6,
       "ma50": 306.31,
-      "average_dollar_volume_20d": 644189212.44,
+      "average_dollar_volume_20d": 647741541.61,
       "price_score": 4.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -16501,7 +16501,7 @@
       "price": 190.85,
       "drawdown_pct": -2.6,
       "ma50": 181.22,
-      "average_dollar_volume_20d": 552069595.03,
+      "average_dollar_volume_20d": 552598249.54,
       "price_score": 3.9,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -16570,7 +16570,7 @@
       "price": 173.06,
       "drawdown_pct": -2.3,
       "ma50": 167.25,
-      "average_dollar_volume_20d": 1648329323.35,
+      "average_dollar_volume_20d": 1649846194.23,
       "price_score": 3.4,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -16639,7 +16639,7 @@
       "price": 105.85,
       "drawdown_pct": -1.9,
       "ma50": 99.89,
-      "average_dollar_volume_20d": 423815214.07,
+      "average_dollar_volume_20d": 423884016.57,
       "price_score": 2.8,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -16708,7 +16708,7 @@
       "price": 380.49,
       "drawdown_pct": -1.5,
       "ma50": 360.17,
-      "average_dollar_volume_20d": 248676512.11,
+      "average_dollar_volume_20d": 249062709.45,
       "price_score": 2.3,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -16892,7 +16892,7 @@
       "price": 207.04,
       "drawdown_pct": -1.0,
       "ma50": 180.52,
-      "average_dollar_volume_20d": 3710225228.2,
+      "average_dollar_volume_20d": 3713216956.11,
       "price_score": 1.4,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -16961,7 +16961,7 @@
       "price": 91.43,
       "drawdown_pct": -0.9,
       "ma50": 83.64,
-      "average_dollar_volume_20d": 890213881.25,
+      "average_dollar_volume_20d": 891772762.75,
       "price_score": 1.3,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -17099,7 +17099,7 @@
       "price": 230.67,
       "drawdown_pct": 0.0,
       "ma50": 187.71,
-      "average_dollar_volume_20d": 1578399520.51,
+      "average_dollar_volume_20d": 1580466323.7,
       "price_score": 0.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -17122,7 +17122,7 @@
       "price": 131.5,
       "drawdown_pct": 0.0,
       "ma50": 106.64,
-      "average_dollar_volume_20d": 3510008992.89,
+      "average_dollar_volume_20d": 3516289432.89,
       "price_score": 0.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -17145,7 +17145,7 @@
       "price": 195.13,
       "drawdown_pct": 0.0,
       "ma50": 155.36,
-      "average_dollar_volume_20d": 1138849519.37,
+      "average_dollar_volume_20d": 1139177337.78,
       "price_score": 0.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -17168,7 +17168,7 @@
       "price": 398.0,
       "drawdown_pct": 0.0,
       "ma50": 316.54,
-      "average_dollar_volume_20d": 2107191395.07,
+      "average_dollar_volume_20d": 2107581435.07,
       "price_score": 0.0,
       "price_date": "2026-12-21",
       "price_signals": {
@@ -17191,7 +17191,7 @@
       "price": 493.26,
       "drawdown_pct": 0.0,
       "ma50": 383.47,
-      "average_dollar_volume_20d": 3798901482.54,
+      "average_dollar_volume_20d": 3799947193.76,
       "price_score": 0.0,
       "price_date": "2026-12-21",
       "price_signals": {
