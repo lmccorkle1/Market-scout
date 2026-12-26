@@ -1,14 +1,12 @@
 {
   "schema_version": 9,
-  "status": "partial",
-  "generated_at": "2026-12-25T02:36:26.757678Z",
+  "status": "ok",
+  "generated_at": "2026-12-26T02:22:19.182553Z",
   "universe_source": "Wikipedia S&P 500 list + disclosed selected growth/ETF symbols",
   "universe_count": 515,
-  "screened_count": 514,
-  "failed_count": 1,
-  "failed_symbols": [
-    "BAX"
-  ],
+  "screened_count": 515,
+  "failed_count": 0,
+  "failed_symbols": [],
   "score_explanation": "Price score screens the full universe. The research shortlist scores verified fundamentals (30), valuation (25), selloff (20), and financial strength (15). Catalysts (10) require manual research and are not awarded automatically.",
   "research_method": {
     "candidate_pool": 40,
@@ -130,7 +128,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -264,7 +262,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -415,7 +413,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 55 days ago"
+              "reason": "Latest quarterly period ended 56 days ago"
             },
             {
               "id": "dilution",
@@ -568,7 +566,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 147 days ago"
+              "reason": "Latest quarterly period ended 148 days ago"
             },
             {
               "id": "dilution",
@@ -719,7 +717,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 147 days ago"
+              "reason": "Latest quarterly period ended 148 days ago"
             },
             {
               "id": "dilution",
@@ -872,7 +870,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 147 days ago"
+              "reason": "Latest quarterly period ended 148 days ago"
             },
             {
               "id": "dilution",
@@ -1004,7 +1002,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -1152,7 +1150,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -1281,7 +1279,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -1416,7 +1414,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -1558,7 +1556,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -1704,7 +1702,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -1836,7 +1834,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -1982,7 +1980,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -2114,7 +2112,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -2389,7 +2387,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -2537,7 +2535,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -2683,7 +2681,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 55 days ago"
+              "reason": "Latest quarterly period ended 56 days ago"
             },
             {
               "id": "dilution",
@@ -2834,7 +2832,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -2982,7 +2980,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 147 days ago"
+              "reason": "Latest quarterly period ended 148 days ago"
             },
             {
               "id": "dilution",
@@ -3098,7 +3096,7 @@
           "comparisons": {
             "trailing_pe": {
               "value": 18.36,
-              "sector_median": 15.45,
+              "sector_median": 15.42,
               "cheapness_percentile": 8.3,
               "peer_count": 6
             },
@@ -3124,7 +3122,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 116 days ago"
+              "reason": "Latest quarterly period ended 117 days ago"
             },
             {
               "id": "dilution",
@@ -3238,7 +3236,7 @@
           "comparisons": {
             "trailing_pe": {
               "value": 10.5,
-              "sector_median": 15.45,
+              "sector_median": 15.42,
               "cheapness_percentile": 75.0,
               "peer_count": 6
             },
@@ -3270,7 +3268,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -3386,7 +3384,7 @@
           "comparisons": {
             "trailing_pe": {
               "value": 8.5,
-              "sector_median": 15.45,
+              "sector_median": 15.42,
               "cheapness_percentile": 91.7,
               "peer_count": 6
             },
@@ -3418,7 +3416,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 147 days ago"
+              "reason": "Latest quarterly period ended 148 days ago"
             },
             {
               "id": "dilution",
@@ -3547,7 +3545,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -3678,7 +3676,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -3824,7 +3822,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -3972,7 +3970,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -4101,7 +4099,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -4249,7 +4247,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 147 days ago"
+              "reason": "Latest quarterly period ended 148 days ago"
             },
             {
               "id": "dilution",
@@ -4376,7 +4374,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -4441,7 +4439,7 @@
           "earnings_growth_pct": -65.9,
           "profit_margin_pct": 13.59,
           "return_on_equity_pct": 8.64,
-          "trailing_pe": 101.01,
+          "trailing_pe": 100.38,
           "ev_to_ebitda": 45.16,
           "fcf_yield_pct": 1.09,
           "debt_to_equity": 27.78,
@@ -4489,7 +4487,7 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 101.01,
+              "value": 100.38,
               "sector_median": 22.48,
               "cheapness_percentile": 2.8,
               "peer_count": 18
@@ -4522,7 +4520,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 147 days ago"
+              "reason": "Latest quarterly period ended 148 days ago"
             },
             {
               "id": "dilution",
@@ -4649,7 +4647,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -4765,7 +4763,7 @@
           "comparisons": {
             "trailing_pe": {
               "value": 17.43,
-              "sector_median": 15.45,
+              "sector_median": 15.42,
               "cheapness_percentile": 25.0,
               "peer_count": 6
             },
@@ -4791,7 +4789,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 116 days ago"
+              "reason": "Latest quarterly period ended 117 days ago"
             },
             {
               "id": "dilution",
@@ -4918,7 +4916,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -4973,9 +4971,9 @@
         "versus_ma20_pct": 4.77,
         "above_20d_low_pct": 10.14,
         "return_63d_pct": 7.13,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -1.04,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -1.34,
+        "sector_sample_size": 60
       },
       "research": {
         "metrics": {
@@ -5045,7 +5043,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -5100,9 +5098,9 @@
         "versus_ma20_pct": 4.39,
         "above_20d_low_pct": 8.91,
         "return_63d_pct": 5.71,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -2.46,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -2.76,
+        "sector_sample_size": 60
       },
       "research": {
         "metrics": {
@@ -5172,7 +5170,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -5320,7 +5318,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -5470,7 +5468,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 116 days ago"
+              "reason": "Latest quarterly period ended 117 days ago"
             },
             {
               "id": "dilution",
@@ -5618,7 +5616,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 147 days ago"
+              "reason": "Latest quarterly period ended 148 days ago"
             },
             {
               "id": "dilution",
@@ -5769,7 +5767,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -5896,7 +5894,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -5961,7 +5959,7 @@
           "earnings_growth_pct": -20.4,
           "profit_margin_pct": 11.12,
           "return_on_equity_pct": 28.3,
-          "trailing_pe": 13.49,
+          "trailing_pe": 13.43,
           "ev_to_ebitda": 9.01,
           "fcf_yield_pct": 5.5,
           "debt_to_equity": 32.17,
@@ -5971,7 +5969,7 @@
         },
         "component_scores": {
           "fundamentals_30": 7.8,
-          "valuation_25": 21.0,
+          "valuation_25": 21.1,
           "selloff_20": 14.9,
           "financial_strength_15": 15.0,
           "catalysts_10": null
@@ -6009,8 +6007,8 @@
           "metrics_available": 3,
           "comparisons": {
             "trailing_pe": {
-              "value": 13.49,
-              "sector_median": 15.45,
+              "value": 13.43,
+              "sector_median": 15.42,
               "cheapness_percentile": 58.3,
               "peer_count": 6
             },
@@ -6042,7 +6040,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -6190,7 +6188,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 86 days ago"
+              "reason": "Latest quarterly period ended 87 days ago"
             },
             {
               "id": "dilution",
@@ -6304,7 +6302,7 @@
           "comparisons": {
             "trailing_pe": {
               "value": 17.41,
-              "sector_median": 15.45,
+              "sector_median": 15.42,
               "cheapness_percentile": 41.7,
               "peer_count": 6
             },
@@ -6336,7 +6334,7 @@
             {
               "id": "filing_freshness",
               "status": "clear",
-              "reason": "Latest quarterly period ended 147 days ago"
+              "reason": "Latest quarterly period ended 148 days ago"
             },
             {
               "id": "dilution",
@@ -7242,9 +7240,9 @@
         "versus_ma20_pct": 4.14,
         "above_20d_low_pct": 10.45,
         "return_63d_pct": 19.52,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 11.35,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 11.05,
+        "sector_sample_size": 60
       }
     },
     {
@@ -7357,9 +7355,9 @@
         "versus_ma20_pct": 2.28,
         "above_20d_low_pct": 6.25,
         "return_63d_pct": -7.45,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -15.62,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -15.92,
+        "sector_sample_size": 60
       }
     },
     {
@@ -7656,9 +7654,9 @@
         "versus_ma20_pct": -0.91,
         "above_20d_low_pct": 2.23,
         "return_63d_pct": 6.66,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -1.51,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -1.81,
+        "sector_sample_size": 60
       }
     },
     {
@@ -8001,9 +7999,9 @@
         "versus_ma20_pct": -0.97,
         "above_20d_low_pct": 4.81,
         "return_63d_pct": -9.11,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -17.28,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -17.58,
+        "sector_sample_size": 60
       }
     },
     {
@@ -8093,9 +8091,9 @@
         "versus_ma20_pct": -2.21,
         "above_20d_low_pct": 4.57,
         "return_63d_pct": 0.31,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -7.86,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -8.16,
+        "sector_sample_size": 60
       }
     },
     {
@@ -8668,9 +8666,9 @@
         "versus_ma20_pct": 4.69,
         "above_20d_low_pct": 10.78,
         "return_63d_pct": 8.17,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 0.0,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -0.3,
+        "sector_sample_size": 60
       }
     },
     {
@@ -8967,9 +8965,9 @@
         "versus_ma20_pct": -1.66,
         "above_20d_low_pct": 2.97,
         "return_63d_pct": 10.12,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 1.95,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 1.65,
+        "sector_sample_size": 60
       }
     },
     {
@@ -9266,9 +9264,9 @@
         "versus_ma20_pct": 0.13,
         "above_20d_low_pct": 3.73,
         "return_63d_pct": -6.37,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -14.54,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -14.84,
+        "sector_sample_size": 60
       }
     },
     {
@@ -9565,9 +9563,9 @@
         "versus_ma20_pct": 7.09,
         "above_20d_low_pct": 17.17,
         "return_63d_pct": -13.8,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -21.97,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -22.27,
+        "sector_sample_size": 60
       }
     },
     {
@@ -9657,9 +9655,9 @@
         "versus_ma20_pct": -4.29,
         "above_20d_low_pct": 5.74,
         "return_63d_pct": -9.14,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -17.31,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -17.61,
+        "sector_sample_size": 60
       }
     },
     {
@@ -9910,9 +9908,9 @@
         "versus_ma20_pct": 0.7,
         "above_20d_low_pct": 7.0,
         "return_63d_pct": -2.12,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -10.29,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -10.59,
+        "sector_sample_size": 60
       }
     },
     {
@@ -9946,7 +9944,7 @@
       "price": 444.82,
       "drawdown_pct": -19.5,
       "ma50": 436.17,
-      "average_dollar_volume_20d": 204368900.36,
+      "average_dollar_volume_20d": 204369011.57,
       "price_score": 29.2,
       "price_date": "2026-12-24",
       "price_signals": {
@@ -10209,9 +10207,9 @@
         "versus_ma20_pct": 1.48,
         "above_20d_low_pct": 4.33,
         "return_63d_pct": -2.24,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -10.41,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -10.71,
+        "sector_sample_size": 60
       }
     },
     {
@@ -10393,9 +10391,9 @@
         "versus_ma20_pct": 2.02,
         "above_20d_low_pct": 9.29,
         "return_63d_pct": 4.09,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -4.08,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -4.38,
+        "sector_sample_size": 60
       }
     },
     {
@@ -10692,9 +10690,9 @@
         "versus_ma20_pct": -2.95,
         "above_20d_low_pct": 4.75,
         "return_63d_pct": -5.48,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -13.65,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -13.95,
+        "sector_sample_size": 60
       }
     },
     {
@@ -10899,9 +10897,9 @@
         "versus_ma20_pct": 8.24,
         "above_20d_low_pct": 13.4,
         "return_63d_pct": 10.85,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 2.68,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 2.38,
+        "sector_sample_size": 60
       }
     },
     {
@@ -10945,9 +10943,9 @@
         "versus_ma20_pct": 2.5,
         "above_20d_low_pct": 8.77,
         "return_63d_pct": -1.72,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -9.89,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -10.19,
+        "sector_sample_size": 60
       }
     },
     {
@@ -11520,9 +11518,9 @@
         "versus_ma20_pct": 2.67,
         "above_20d_low_pct": 5.8,
         "return_63d_pct": 7.31,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -0.86,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -1.16,
+        "sector_sample_size": 60
       }
     },
     {
@@ -11589,9 +11587,9 @@
         "versus_ma20_pct": -2.44,
         "above_20d_low_pct": 0.77,
         "return_63d_pct": -7.22,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -15.39,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -15.69,
+        "sector_sample_size": 60
       }
     },
     {
@@ -12049,9 +12047,9 @@
         "versus_ma20_pct": 3.24,
         "above_20d_low_pct": 14.09,
         "return_63d_pct": -5.77,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -13.94,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -14.24,
+        "sector_sample_size": 60
       }
     },
     {
@@ -12118,9 +12116,9 @@
         "versus_ma20_pct": -1.41,
         "above_20d_low_pct": 1.91,
         "return_63d_pct": -4.49,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -12.66,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -12.96,
+        "sector_sample_size": 60
       }
     },
     {
@@ -12187,9 +12185,9 @@
         "versus_ma20_pct": -0.22,
         "above_20d_low_pct": 3.42,
         "return_63d_pct": -6.07,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -14.24,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -14.54,
+        "sector_sample_size": 60
       }
     },
     {
@@ -12371,9 +12369,9 @@
         "versus_ma20_pct": 1.96,
         "above_20d_low_pct": 5.14,
         "return_63d_pct": 9.86,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 1.69,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 1.39,
+        "sector_sample_size": 60
       }
     },
     {
@@ -12555,9 +12553,9 @@
         "versus_ma20_pct": 1.58,
         "above_20d_low_pct": 5.71,
         "return_63d_pct": 7.17,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -1.0,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -1.3,
+        "sector_sample_size": 60
       }
     },
     {
@@ -12923,9 +12921,9 @@
         "versus_ma20_pct": -0.76,
         "above_20d_low_pct": 4.89,
         "return_63d_pct": 19.58,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 11.41,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 11.11,
+        "sector_sample_size": 60
       }
     },
     {
@@ -13153,9 +13151,9 @@
         "versus_ma20_pct": 3.46,
         "above_20d_low_pct": 6.6,
         "return_63d_pct": 3.61,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -4.56,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -4.86,
+        "sector_sample_size": 60
       }
     },
     {
@@ -13245,9 +13243,9 @@
         "versus_ma20_pct": -1.37,
         "above_20d_low_pct": 5.76,
         "return_63d_pct": 8.77,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 0.6,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 0.3,
+        "sector_sample_size": 60
       }
     },
     {
@@ -13544,9 +13542,9 @@
         "versus_ma20_pct": -0.62,
         "above_20d_low_pct": 1.64,
         "return_63d_pct": -0.15,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -8.32,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -8.62,
+        "sector_sample_size": 60
       }
     },
     {
@@ -13590,9 +13588,9 @@
         "versus_ma20_pct": -1.36,
         "above_20d_low_pct": 4.65,
         "return_63d_pct": 21.84,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 13.67,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 13.37,
+        "sector_sample_size": 60
       }
     },
     {
@@ -13705,9 +13703,9 @@
         "versus_ma20_pct": -1.44,
         "above_20d_low_pct": 2.69,
         "return_63d_pct": 14.19,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 6.02,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 5.72,
+        "sector_sample_size": 60
       }
     },
     {
@@ -13895,6 +13893,29 @@
       }
     },
     {
+      "ticker": "BAX",
+      "sector": "Health Care",
+      "industry": "Health Care Equipment",
+      "cik": 10456,
+      "price": 26.43,
+      "drawdown_pct": -6.7,
+      "ma50": 25.71,
+      "average_dollar_volume_20d": 129338266.23,
+      "price_score": 10.1,
+      "price_date": "2026-12-24",
+      "price_signals": {
+        "status": "stabilizing",
+        "return_5d_pct": 3.65,
+        "return_20d_pct": -3.01,
+        "versus_ma20_pct": 1.63,
+        "above_20d_low_pct": 5.26,
+        "return_63d_pct": 13.14,
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 4.67,
+        "sector_sample_size": 60
+      }
+    },
+    {
       "ticker": "MRNA",
       "sector": "Health Care",
       "industry": "Biotechnology",
@@ -13912,9 +13933,9 @@
         "versus_ma20_pct": 3.46,
         "above_20d_low_pct": 14.74,
         "return_63d_pct": 26.14,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 17.97,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 17.67,
+        "sector_sample_size": 60
       }
     },
     {
@@ -14073,9 +14094,9 @@
         "versus_ma20_pct": -0.86,
         "above_20d_low_pct": 3.0,
         "return_63d_pct": 10.49,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 2.32,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 2.02,
+        "sector_sample_size": 60
       }
     },
     {
@@ -14326,9 +14347,9 @@
         "versus_ma20_pct": 2.81,
         "above_20d_low_pct": 7.53,
         "return_63d_pct": 9.8,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 1.63,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 1.33,
+        "sector_sample_size": 60
       }
     },
     {
@@ -14441,9 +14462,9 @@
         "versus_ma20_pct": -0.42,
         "above_20d_low_pct": 2.11,
         "return_63d_pct": 21.13,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 12.96,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 12.66,
+        "sector_sample_size": 60
       }
     },
     {
@@ -14625,9 +14646,9 @@
         "versus_ma20_pct": 6.94,
         "above_20d_low_pct": 13.0,
         "return_63d_pct": 18.53,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 10.36,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 10.06,
+        "sector_sample_size": 60
       }
     },
     {
@@ -14717,9 +14738,9 @@
         "versus_ma20_pct": 1.31,
         "above_20d_low_pct": 3.49,
         "return_63d_pct": 0.19,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -7.98,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -8.28,
+        "sector_sample_size": 60
       }
     },
     {
@@ -14924,9 +14945,9 @@
         "versus_ma20_pct": 2.85,
         "above_20d_low_pct": 8.15,
         "return_63d_pct": 4.97,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -3.2,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -3.5,
+        "sector_sample_size": 60
       }
     },
     {
@@ -14947,9 +14968,9 @@
         "versus_ma20_pct": 4.8,
         "above_20d_low_pct": 12.16,
         "return_63d_pct": 23.03,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 14.86,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 14.56,
+        "sector_sample_size": 60
       }
     },
     {
@@ -15039,9 +15060,9 @@
         "versus_ma20_pct": 0.7,
         "above_20d_low_pct": 5.78,
         "return_63d_pct": 11.97,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 3.8,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 3.5,
+        "sector_sample_size": 60
       }
     },
     {
@@ -15200,9 +15221,9 @@
         "versus_ma20_pct": 0.59,
         "above_20d_low_pct": 4.14,
         "return_63d_pct": 16.14,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 7.97,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 7.67,
+        "sector_sample_size": 60
       }
     },
     {
@@ -15292,9 +15313,9 @@
         "versus_ma20_pct": 0.47,
         "above_20d_low_pct": 3.65,
         "return_63d_pct": 17.43,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 9.26,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 8.96,
+        "sector_sample_size": 60
       }
     },
     {
@@ -15706,9 +15727,9 @@
         "versus_ma20_pct": 1.51,
         "above_20d_low_pct": 4.31,
         "return_63d_pct": 11.38,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 3.21,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 2.91,
+        "sector_sample_size": 60
       }
     },
     {
@@ -15775,9 +15796,9 @@
         "versus_ma20_pct": 4.05,
         "above_20d_low_pct": 7.87,
         "return_63d_pct": 0.82,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -7.35,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -7.65,
+        "sector_sample_size": 60
       }
     },
     {
@@ -15890,9 +15911,9 @@
         "versus_ma20_pct": 2.27,
         "above_20d_low_pct": 5.5,
         "return_63d_pct": 18.59,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 10.42,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 10.12,
+        "sector_sample_size": 60
       }
     },
     {
@@ -15936,9 +15957,9 @@
         "versus_ma20_pct": 0.5,
         "above_20d_low_pct": 2.66,
         "return_63d_pct": 15.58,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 7.41,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 7.11,
+        "sector_sample_size": 60
       }
     },
     {
@@ -15982,9 +16003,9 @@
         "versus_ma20_pct": 3.2,
         "above_20d_low_pct": 5.67,
         "return_63d_pct": 26.92,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 18.75,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 18.45,
+        "sector_sample_size": 60
       }
     },
     {
@@ -16051,9 +16072,9 @@
         "versus_ma20_pct": 0.24,
         "above_20d_low_pct": 1.93,
         "return_63d_pct": 22.98,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 14.81,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 14.51,
+        "sector_sample_size": 60
       }
     },
     {
@@ -16143,9 +16164,9 @@
         "versus_ma20_pct": 0.67,
         "above_20d_low_pct": 2.93,
         "return_63d_pct": 23.37,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 15.2,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 14.9,
+        "sector_sample_size": 60
       }
     },
     {
@@ -16166,9 +16187,9 @@
         "versus_ma20_pct": 4.26,
         "above_20d_low_pct": 19.11,
         "return_63d_pct": 33.76,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 25.59,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 25.29,
+        "sector_sample_size": 60
       }
     },
     {
@@ -16235,9 +16256,9 @@
         "versus_ma20_pct": 2.6,
         "above_20d_low_pct": 8.24,
         "return_63d_pct": 33.32,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 25.15,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 24.85,
+        "sector_sample_size": 60
       }
     },
     {
@@ -16258,9 +16279,9 @@
         "versus_ma20_pct": 2.55,
         "above_20d_low_pct": 6.01,
         "return_63d_pct": 26.21,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 18.04,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 17.74,
+        "sector_sample_size": 60
       }
     },
     {
@@ -16304,9 +16325,9 @@
         "versus_ma20_pct": 5.29,
         "above_20d_low_pct": 10.94,
         "return_63d_pct": 2.33,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -5.84,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -6.14,
+        "sector_sample_size": 60
       }
     },
     {
@@ -16373,9 +16394,9 @@
         "versus_ma20_pct": 1.86,
         "above_20d_low_pct": 6.1,
         "return_63d_pct": 7.43,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -0.74,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -1.04,
+        "sector_sample_size": 60
       }
     },
     {
@@ -16580,9 +16601,9 @@
         "versus_ma20_pct": 4.0,
         "above_20d_low_pct": 8.09,
         "return_63d_pct": 7.05,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -1.12,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -1.42,
+        "sector_sample_size": 60
       }
     },
     {
@@ -16626,9 +16647,9 @@
         "versus_ma20_pct": 1.32,
         "above_20d_low_pct": 3.32,
         "return_63d_pct": 15.19,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 7.02,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 6.72,
+        "sector_sample_size": 60
       }
     },
     {
@@ -16695,9 +16716,9 @@
         "versus_ma20_pct": 2.21,
         "above_20d_low_pct": 6.55,
         "return_63d_pct": 12.13,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 3.96,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 3.66,
+        "sector_sample_size": 60
       }
     },
     {
@@ -16971,9 +16992,9 @@
         "versus_ma20_pct": 2.6,
         "above_20d_low_pct": 6.02,
         "return_63d_pct": 41.0,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": 32.83,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": 32.53,
+        "sector_sample_size": 60
       }
     },
     {
@@ -17155,9 +17176,9 @@
         "versus_ma20_pct": 4.37,
         "above_20d_low_pct": 9.9,
         "return_63d_pct": 7.97,
-        "sector_return_63d_pct": 8.17,
-        "sector_relative_63d_pp": -0.2,
-        "sector_sample_size": 59
+        "sector_return_63d_pct": 8.47,
+        "sector_relative_63d_pp": -0.5,
+        "sector_sample_size": 60
       }
     },
     {
