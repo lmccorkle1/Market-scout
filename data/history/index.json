@@ -416,6 +416,19 @@
         "NVDA",
         "RDDT"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "generated_at": "2026-12-30T02:43:01.614929Z",
+      "path": "2026-12-29.json",
+      "sha256": "9c12add0dac2f3ef29211885163c5bf3eef0e2528b8096a26f1f4b881a17a0ed",
+      "top_tickers": [
+        "SNDK",
+        "INTU",
+        "FIS",
+        "RDDT",
+        "NVDA"
+      ]
     }
   ]
 }
